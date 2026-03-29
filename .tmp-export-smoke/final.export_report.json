@@ -1,0 +1,38 @@
+{
+  "acceptance_blocked": false,
+  "doc_id": "smoke-doc",
+  "exported": true,
+  "metadata": {
+    "duplicate_translation_segment_ids": [],
+    "qa_error_count": 0,
+    "qa_warning_count": 0,
+    "source_entry_count": 2,
+    "translation_provider_kind": "llm_json",
+    "translation_request_id": "req-1",
+    "unused_translation_segment_ids": [],
+    "updated_part_names": [
+      "word/document.xml"
+    ]
+  },
+  "modified_part_count": 1,
+  "modified_parts": [
+    "word/document.xml"
+  ],
+  "notes": [],
+  "output_docx": "D:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.tmp-export-smoke\\final.docx",
+  "producer_version": "0.1.0",
+  "rebuilt_docx": "D:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.tmp-export-smoke\\rebuilt.docx",
+  "release_ready": true,
+  "review_segment_count": 0,
+  "schema_version": "1.0.0",
+  "skipped_segment_count": 0,
+  "source_docx": "D:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.tmp-export-smoke\\source.docx",
+  "support_counts_by_level": {},
+  "support_reason_counts": {},
+  "untouched_parts_count": 1,
+  "warnings": [
+    "Current support is strongest for plain paragraphs, tables, headers/footers, and footnotes/endnotes. Hyperlinks, bookmarks, fields, highlight semantics, and mixed formatting remain only partially supported.",
+    "Text boxes, shape text, comments, and image-contained text remain unsupported and require manual review.",
+    "Text boxes are not validated."
+  ]
+}

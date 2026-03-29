@@ -1,0 +1,318 @@
+{
+  "doc_id": "24246c92648c43aa101bd317193a0af9ed1f381ceff925ca7103bb5f20a1b193",
+  "metadata": {
+    "attention_segment_ids": [
+      "14bcacd90a95d6f7b6569eba4e636fce1fdf5b0ffb156dd72935489930a8c64e",
+      "ba0b7a4ff7000c0edde0f5394467b57edb30584ee7e93e1384858ca30b70ef27",
+      "b6238c3e387a87daeb9fbc7f470e155dda59c0d86d741843ba3bc621b840f4b1",
+      "eb3179f4e4039064b38ab946fe4b03d8de4ed96b8e9c192e6259d1b47143b78e",
+      "8a70ddd5ec6ca15637dca7da4e4a00fbae1e4cc9dce0d8ce01c69c78bc6696a5"
+    ],
+    "duplicate_translation_segment_ids": [],
+    "reason_counts": {
+      "segment_not_translatable": 4,
+      "segment_reinserted": 11,
+      "segment_requires_review": 1
+    },
+    "status_counts": {
+      "reinserted": 11,
+      "review": 1,
+      "skipped": 4
+    },
+    "translation_doc_id": "24246c92648c43aa101bd317193a0af9ed1f381ceff925ca7103bb5f20a1b193",
+    "translation_doc_id_verified": true,
+    "translation_dry_run": false,
+    "translation_provider_kind": "llm_json",
+    "translation_request_id": "qa-smoke",
+    "unused_translation_segment_ids": []
+  },
+  "output_docx": "d:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.tmp-qa-smoke\\translated.docx",
+  "producer_version": "0.1.0",
+  "schema_version": "1.0.0",
+  "segments": [
+    {
+      "block_id": "22af14d0f70ae8f66c2576653bfb9fb89bd574b2eb9b03c0e0933f1e0b544c23",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[1]",
+      "metadata": {
+        "text_group_count": 1,
+        "token_count": 0,
+        "writable_node_count": 3
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "440afd42e643b98a24e486e18d22e5e00101175762a3c7bb06c63136e7db7891",
+      "status": "reinserted",
+      "token_count": 0
+    },
+    {
+      "block_id": "a03a79718a34cf13ac27b01d4939ca95f54c3c8c6704bdb5218db782d2a95858",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[2]",
+      "metadata": {},
+      "notes": [
+        "Ambiguous source item 'AB12' retained without protection in block /w:document[1]/w:body[1]/w:p[2].",
+        "Segment contains ambiguous inline text that may require manual review before translation."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_requires_review",
+      "segment_id": "14bcacd90a95d6f7b6569eba4e636fce1fdf5b0ffb156dd72935489930a8c64e",
+      "status": "review",
+      "token_count": 1
+    },
+    {
+      "block_id": "23c6ea9ada0a59b0a4e5f8145df2309cf640c93dc0bd3e3550b37a24a1ecd713",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[3]",
+      "metadata": {},
+      "notes": [
+        "Segment contains no visible translatable text and was left unchanged."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_not_translatable",
+      "segment_id": "ba0b7a4ff7000c0edde0f5394467b57edb30584ee7e93e1384858ca30b70ef27",
+      "status": "skipped",
+      "token_count": 1
+    },
+    {
+      "block_id": "3f70bfaa60cb9985c22348cc24dc16dca13f0ae27b7d5bed2e1e12b2775967bb",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]/w:p[1]",
+      "metadata": {
+        "text_group_count": 1,
+        "token_count": 0,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "8a15ed3a76ed3d77133748032940bb17c854d3ff6ec69a5f3637676340601305",
+      "status": "reinserted",
+      "token_count": 0
+    },
+    {
+      "block_id": "f8048bafe00a268becfc17a304cd107aa9385eb007b580d119291724473566e8",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]",
+      "metadata": {},
+      "notes": [
+        "Segment contains no visible translatable text and was left unchanged."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_not_translatable",
+      "segment_id": "b6238c3e387a87daeb9fbc7f470e155dda59c0d86d741843ba3bc621b840f4b1",
+      "status": "skipped",
+      "token_count": 1
+    },
+    {
+      "block_id": "52279e5f5ed5672148af4a636e5963164547759ce4ce1d51a0d10ed9217c4c89",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[4]",
+      "metadata": {
+        "text_group_count": 3,
+        "token_count": 2,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "a3a5d99a5d5716e3766bb360a95e15856f48f2b77919501ac022c5b15c623637",
+      "status": "reinserted",
+      "token_count": 2
+    },
+    {
+      "block_id": "f6440fe2486ebdf6b5723c8abe77f68a590af67af8b8cb0db783f46e3dafb6ca",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[5]",
+      "metadata": {
+        "text_group_count": 4,
+        "token_count": 3,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "fef4d3a8d1b46174aadcfe95b98726a9a49afd276daa2640d835e46d7917cd82",
+      "status": "reinserted",
+      "token_count": 3
+    },
+    {
+      "block_id": "37b979c94c5f5c523681bb6cc9750949e999e0a43e6838e506c7456d8c3f4d6c",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[6]",
+      "metadata": {
+        "text_group_count": 3,
+        "token_count": 2,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "48cff34c210a5533682cd22ee646ecb29b31903edb46a96df8fb1fceed0e33d8",
+      "status": "reinserted",
+      "token_count": 2
+    },
+    {
+      "block_id": "6f62f3391879758da653361b473af8b33fbc7b05f4b272735c0f0a683c5fe635",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[7]",
+      "metadata": {
+        "text_group_count": 1,
+        "token_count": 0,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "70a7582643d6eb26d63d25d3af68f1c5fcc11ecd760ea6ab56f29e71791b7b8b",
+      "status": "reinserted",
+      "token_count": 0
+    },
+    {
+      "block_id": "e514bb19abe16782a29df072fc0d0c98272685369a9e081fbfcd6ba987408bf0",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[8]",
+      "metadata": {
+        "text_group_count": 3,
+        "token_count": 2,
+        "writable_node_count": 3
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "a5719ab96b02972bf2824b6e1145cdef0460ff96df726ed10ddb2d66804ca440",
+      "status": "reinserted",
+      "token_count": 2
+    },
+    {
+      "block_id": "de3af9f1bbf53c5d04192845135cdab12ad17374f956ab820b74147ec3fc71e1",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[9]",
+      "metadata": {},
+      "notes": [
+        "Segment contains no visible translatable text and was left unchanged."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_not_translatable",
+      "segment_id": "eb3179f4e4039064b38ab946fe4b03d8de4ed96b8e9c192e6259d1b47143b78e",
+      "status": "skipped",
+      "token_count": 1
+    },
+    {
+      "block_id": "7abac190bcbcd673093ce0818728376292bc86bf9576e9b4673d8cb8eda59efb",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[10]",
+      "metadata": {},
+      "notes": [
+        "Segment contains no visible translatable text and was left unchanged."
+      ],
+      "part_name": "word/document.xml",
+      "reason": "segment_not_translatable",
+      "segment_id": "8a70ddd5ec6ca15637dca7da4e4a00fbae1e4cc9dce0d8ce01c69c78bc6696a5",
+      "status": "skipped",
+      "token_count": 1
+    },
+    {
+      "block_id": "35d12e0048c950fad852518f18967b229d81720669dcc6a618ed3a8557639994",
+      "block_xml_path": "/w:hdr[1]/w:p[1]",
+      "metadata": {
+        "text_group_count": 1,
+        "token_count": 0,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/header1.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "f3cb45703aa75a9efebaea21b25c4e6c1f4b89ef94e4a355de6416b51068798c",
+      "status": "reinserted",
+      "token_count": 0
+    },
+    {
+      "block_id": "3799eea3583851321e5ecb73dd962e9fb86d6a78923a13c68aded4f4c584f1e6",
+      "block_xml_path": "/w:ftr[1]/w:p[1]",
+      "metadata": {
+        "text_group_count": 1,
+        "token_count": 0,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/footer1.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "724d92508d3e7a6964e9f2dd091424c5c61f96d510d3b1db4835c3a0de2f583c",
+      "status": "reinserted",
+      "token_count": 0
+    },
+    {
+      "block_id": "a079cb189e8a76b270cac6b2f562792a36d3d724bda6267f54bead2ee745b1f1",
+      "block_xml_path": "/w:footnotes[1]/w:footnote[1]/w:p[1]",
+      "metadata": {
+        "text_group_count": 1,
+        "token_count": 0,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/footnotes.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "281d9dd423a87ba8c18d03f2fbb68527792f2d5cc177f3a5876bd703f5f64727",
+      "status": "reinserted",
+      "token_count": 0
+    },
+    {
+      "block_id": "531b7ff03977194181ebd68c3a535c003d7a1d6b53c893af1c5483262312061b",
+      "block_xml_path": "/w:endnotes[1]/w:endnote[1]/w:p[1]",
+      "metadata": {
+        "text_group_count": 1,
+        "token_count": 0,
+        "writable_node_count": 1
+      },
+      "notes": [
+        "Visible text was reinserted by block-level OOXML mapping.",
+        "Protected placeholders were expanded back to their original source text or preserved inline boundaries."
+      ],
+      "part_name": "word/endnotes.xml",
+      "reason": "segment_reinserted",
+      "segment_id": "854c85c491a3a1989696619785f8e95655d24612f4548e698bdef67e44cbddd2",
+      "status": "reinserted",
+      "token_count": 0
+    }
+  ],
+  "source_docx": "D:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.tmp-qa-smoke\\source.docx",
+  "summary": {
+    "notes": [
+      "Only supported block-level visible text nodes were rewritten.",
+      "Unsupported mixed-style or cross-boundary cases were skipped for manual review.",
+      "Modified XML parts are reserialized with lxml; lexical formatting may normalize even when OOXML structure is preserved."
+    ],
+    "reinserted_segment_count": 11,
+    "review_segment_count": 1,
+    "skipped_segment_count": 4,
+    "total_segment_count": 16,
+    "updated_part_count": 5,
+    "updated_part_names": [
+      "word/document.xml",
+      "word/endnotes.xml",
+      "word/footer1.xml",
+      "word/footnotes.xml",
+      "word/header1.xml"
+    ]
+  }
+}

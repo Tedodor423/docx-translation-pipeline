@@ -1,0 +1,997 @@
+{
+  "doc_id": "24246c92648c43aa101bd317193a0af9ed1f381ceff925ca7103bb5f20a1b193",
+  "segments": [
+    {
+      "block_id": "22af14d0f70ae8f66c2576653bfb9fb89bd574b2eb9b03c0e0933f1e0b544c23",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[1]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "5a68232d0de9a5eb91750ee0ac682595d8068c3cd3b1aa0836e92ab10c87fa7b": "translatable",
+          "7a5a88154a33b6580823bb2121cf666e696995f2f34daa382b0d93c0365e2b04": "translatable",
+          "9e39a6c672c1485ea03c600b51df91dfb4b982f97b47ca536fd707c585febc58": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[1]/w:r[1]/w:t[1]",
+          "/w:document[1]/w:body[1]/w:p[1]/w:r[2]/w:t[1]",
+          "/w:document[1]/w:body[1]/w:p[1]/w:r[3]/w:t[1]"
+        ],
+        "token_count": 0
+      },
+      "next_block_id": "a03a79718a34cf13ac27b01d4939ca95f54c3c8c6704bdb5218db782d2a95858",
+      "next_segment_id": "14bcacd90a95d6f7b6569eba4e636fce1fdf5b0ffb156dd72935489930a8c64e",
+      "notes": [],
+      "part_name": "word/document.xml",
+      "plain_source_text": "Mainbodytext",
+      "previous_block_id": null,
+      "previous_segment_id": null,
+      "protected_text": "Mainbodytext",
+      "requires_review": false,
+      "segment_id": "440afd42e643b98a24e486e18d22e5e00101175762a3c7bb06c63136e7db7891",
+      "sequence_index": 0,
+      "source_item_ids": [
+        "9e39a6c672c1485ea03c600b51df91dfb4b982f97b47ca536fd707c585febc58",
+        "5a68232d0de9a5eb91750ee0ac682595d8068c3cd3b1aa0836e92ab10c87fa7b",
+        "7a5a88154a33b6580823bb2121cf666e696995f2f34daa382b0d93c0365e2b04"
+      ],
+      "source_text": "Mainbodytext",
+      "source_text_with_tokens": "Mainbodytext",
+      "source_unit_ids": [
+        "9e39a6c672c1485ea03c600b51df91dfb4b982f97b47ca536fd707c585febc58",
+        "5a68232d0de9a5eb91750ee0ac682595d8068c3cd3b1aa0836e92ab10c87fa7b",
+        "7a5a88154a33b6580823bb2121cf666e696995f2f34daa382b0d93c0365e2b04"
+      ],
+      "token_ids": [],
+      "tokens": [],
+      "warnings": []
+    },
+    {
+      "block_id": "a03a79718a34cf13ac27b01d4939ca95f54c3c8c6704bdb5218db782d2a95858",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[2]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "677c4f95a11286353953ec6133bd54cf8bcec19ebbf9738fec0bf02941841aab": "ambiguous",
+          "d87dd67a6dffa353d7328458eb18c43b2ee0b8decd13d963c11ab2e54f37b1d0": "protected",
+          "e8d333c4e6d8b8496f1e58fb4993be4e29d5b3c7a4e81a1d4063eef8aa151b63": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[2]/w:r[1]/w:t[1]",
+          "/w:document[1]/w:body[1]/w:p[2]/w:r[2]/w:t[1]",
+          "/w:document[1]/w:body[1]/w:p[2]/w:r[3]/w:t[1]"
+        ],
+        "token_count": 1
+      },
+      "next_block_id": "23c6ea9ada0a59b0a4e5f8145df2309cf640c93dc0bd3e3550b37a24a1ecd713",
+      "next_segment_id": "ba0b7a4ff7000c0edde0f5394467b57edb30584ee7e93e1384858ca30b70ef27",
+      "notes": [],
+      "part_name": "word/document.xml",
+      "plain_source_text": "HV13.1ETCS zařízeníAB12",
+      "previous_block_id": "22af14d0f70ae8f66c2576653bfb9fb89bd574b2eb9b03c0e0933f1e0b544c23",
+      "previous_segment_id": "440afd42e643b98a24e486e18d22e5e00101175762a3c7bb06c63136e7db7891",
+      "protected_text": "{{ID_0001}}ETCS zařízeníAB12",
+      "requires_review": true,
+      "segment_id": "14bcacd90a95d6f7b6569eba4e636fce1fdf5b0ffb156dd72935489930a8c64e",
+      "sequence_index": 1,
+      "source_item_ids": [
+        "d87dd67a6dffa353d7328458eb18c43b2ee0b8decd13d963c11ab2e54f37b1d0",
+        "e8d333c4e6d8b8496f1e58fb4993be4e29d5b3c7a4e81a1d4063eef8aa151b63",
+        "677c4f95a11286353953ec6133bd54cf8bcec19ebbf9738fec0bf02941841aab"
+      ],
+      "source_text": "HV13.1ETCS zařízeníAB12",
+      "source_text_with_tokens": "{{ID_0001}}ETCS zařízeníAB12",
+      "source_unit_ids": [
+        "d87dd67a6dffa353d7328458eb18c43b2ee0b8decd13d963c11ab2e54f37b1d0",
+        "e8d333c4e6d8b8496f1e58fb4993be4e29d5b3c7a4e81a1d4063eef8aa151b63",
+        "677c4f95a11286353953ec6133bd54cf8bcec19ebbf9738fec0bf02941841aab"
+      ],
+      "token_ids": [
+        "36d56a62c67e7705523ff084f5237e7ef1f4d9741633167b1e87a3ba5fb7c837"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[2]/w:r[1]/w:t[1]"
+          ],
+          "block_id": "a03a79718a34cf13ac27b01d4939ca95f54c3c8c6704bdb5218db782d2a95858",
+          "kind": "protected_identifier",
+          "metadata": {
+            "classification": "protected",
+            "classification_reason": "project_vehicle_label"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{ID_0001}}",
+          "preserve_reason": "project_vehicle_label",
+          "source_item_ids": [
+            "d87dd67a6dffa353d7328458eb18c43b2ee0b8decd13d963c11ab2e54f37b1d0"
+          ],
+          "source_text": "HV13.1",
+          "span_end": 11,
+          "span_start": 0,
+          "token_id": "36d56a62c67e7705523ff084f5237e7ef1f4d9741633167b1e87a3ba5fb7c837"
+        }
+      ],
+      "warnings": [
+        "Ambiguous source item 'AB12' retained without protection in block /w:document[1]/w:body[1]/w:p[2].",
+        "Segment contains ambiguous inline text that may require manual review before translation."
+      ]
+    },
+    {
+      "block_id": "23c6ea9ada0a59b0a4e5f8145df2309cf640c93dc0bd3e3550b37a24a1ecd713",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[3]",
+      "is_translatable": false,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "a5c23b58ecf7099716f23a82f87f4f1b20c673c031986391e58ca499ca4777d7": "protected"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[3]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 1
+      },
+      "next_block_id": "3f70bfaa60cb9985c22348cc24dc16dca13f0ae27b7d5bed2e1e12b2775967bb",
+      "next_segment_id": "8a15ed3a76ed3d77133748032940bb17c854d3ff6ec69a5f3637676340601305",
+      "notes": [
+        "Block contains no translatable candidate text after protection."
+      ],
+      "part_name": "word/document.xml",
+      "plain_source_text": "ETCS",
+      "previous_block_id": "a03a79718a34cf13ac27b01d4939ca95f54c3c8c6704bdb5218db782d2a95858",
+      "previous_segment_id": "14bcacd90a95d6f7b6569eba4e636fce1fdf5b0ffb156dd72935489930a8c64e",
+      "protected_text": "{{ABBR_0001}}",
+      "requires_review": false,
+      "segment_id": "ba0b7a4ff7000c0edde0f5394467b57edb30584ee7e93e1384858ca30b70ef27",
+      "sequence_index": 2,
+      "source_item_ids": [
+        "a5c23b58ecf7099716f23a82f87f4f1b20c673c031986391e58ca499ca4777d7"
+      ],
+      "source_text": "ETCS",
+      "source_text_with_tokens": "{{ABBR_0001}}",
+      "source_unit_ids": [
+        "a5c23b58ecf7099716f23a82f87f4f1b20c673c031986391e58ca499ca4777d7"
+      ],
+      "token_ids": [
+        "3536f0df5b842320404b0bcceb31b3f6a769a93bd1bc408212a4e6b80a4aae3b"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[3]/w:r[1]/w:t[1]"
+          ],
+          "block_id": "23c6ea9ada0a59b0a4e5f8145df2309cf640c93dc0bd3e3550b37a24a1ecd713",
+          "kind": "abbreviation",
+          "metadata": {
+            "classification": "protected",
+            "classification_reason": "known_abbreviation"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{ABBR_0001}}",
+          "preserve_reason": "known_abbreviation",
+          "source_item_ids": [
+            "a5c23b58ecf7099716f23a82f87f4f1b20c673c031986391e58ca499ca4777d7"
+          ],
+          "source_text": "ETCS",
+          "span_end": 13,
+          "span_start": 0,
+          "token_id": "3536f0df5b842320404b0bcceb31b3f6a769a93bd1bc408212a4e6b80a4aae3b"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "3f70bfaa60cb9985c22348cc24dc16dca13f0ae27b7d5bed2e1e12b2775967bb",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]/w:p[1]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "table_cell",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "0a80e5624ff339b14ffa378416db01bafba3c9ece9d50416fefac062becfec09": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]/w:p[1]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 0
+      },
+      "next_block_id": "f8048bafe00a268becfc17a304cd107aa9385eb007b580d119291724473566e8",
+      "next_segment_id": "b6238c3e387a87daeb9fbc7f470e155dda59c0d86d741843ba3bc621b840f4b1",
+      "notes": [],
+      "part_name": "word/document.xml",
+      "plain_source_text": "Cell text",
+      "previous_block_id": "23c6ea9ada0a59b0a4e5f8145df2309cf640c93dc0bd3e3550b37a24a1ecd713",
+      "previous_segment_id": "ba0b7a4ff7000c0edde0f5394467b57edb30584ee7e93e1384858ca30b70ef27",
+      "protected_text": "Cell text",
+      "requires_review": false,
+      "segment_id": "8a15ed3a76ed3d77133748032940bb17c854d3ff6ec69a5f3637676340601305",
+      "sequence_index": 3,
+      "source_item_ids": [
+        "0a80e5624ff339b14ffa378416db01bafba3c9ece9d50416fefac062becfec09"
+      ],
+      "source_text": "Cell text",
+      "source_text_with_tokens": "Cell text",
+      "source_unit_ids": [
+        "0a80e5624ff339b14ffa378416db01bafba3c9ece9d50416fefac062becfec09"
+      ],
+      "token_ids": [],
+      "tokens": [],
+      "warnings": []
+    },
+    {
+      "block_id": "f8048bafe00a268becfc17a304cd107aa9385eb007b580d119291724473566e8",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]",
+      "is_translatable": false,
+      "metadata": {
+        "block_parent_kind": "table_cell",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "8065e013661f9e0622dec3ee67228524f572cbcf113f0dd4310ad791293dd516": "protected"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 1
+      },
+      "next_block_id": "52279e5f5ed5672148af4a636e5963164547759ce4ce1d51a0d10ed9217c4c89",
+      "next_segment_id": "a3a5d99a5d5716e3766bb360a95e15856f48f2b77919501ac022c5b15c623637",
+      "notes": [
+        "Block contains no translatable candidate text after protection."
+      ],
+      "part_name": "word/document.xml",
+      "plain_source_text": "-B750",
+      "previous_block_id": "3f70bfaa60cb9985c22348cc24dc16dca13f0ae27b7d5bed2e1e12b2775967bb",
+      "previous_segment_id": "8a15ed3a76ed3d77133748032940bb17c854d3ff6ec69a5f3637676340601305",
+      "protected_text": "{{ID_0001}}",
+      "requires_review": false,
+      "segment_id": "b6238c3e387a87daeb9fbc7f470e155dda59c0d86d741843ba3bc621b840f4b1",
+      "sequence_index": 4,
+      "source_item_ids": [
+        "8065e013661f9e0622dec3ee67228524f572cbcf113f0dd4310ad791293dd516"
+      ],
+      "source_text": "-B750",
+      "source_text_with_tokens": "{{ID_0001}}",
+      "source_unit_ids": [
+        "8065e013661f9e0622dec3ee67228524f572cbcf113f0dd4310ad791293dd516"
+      ],
+      "token_ids": [
+        "f1a453e705588d57df15522c856621e56b4101fdbfce8eddc02fe7058e5d3af3"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]/w:r[1]/w:t[1]"
+          ],
+          "block_id": "f8048bafe00a268becfc17a304cd107aa9385eb007b580d119291724473566e8",
+          "kind": "protected_identifier",
+          "metadata": {
+            "classification": "protected",
+            "classification_reason": "device_or_item_code"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{ID_0001}}",
+          "preserve_reason": "device_or_item_code",
+          "source_item_ids": [
+            "8065e013661f9e0622dec3ee67228524f572cbcf113f0dd4310ad791293dd516"
+          ],
+          "source_text": "-B750",
+          "span_end": 11,
+          "span_start": 0,
+          "token_id": "f1a453e705588d57df15522c856621e56b4101fdbfce8eddc02fe7058e5d3af3"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "52279e5f5ed5672148af4a636e5963164547759ce4ce1d51a0d10ed9217c4c89",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[4]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "57c79023bce8c00de1ce3f69f39beaad1475ddbe48d6f752218d55bd827ced87": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[4]/w:hyperlink[1]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 2
+      },
+      "next_block_id": "f6440fe2486ebdf6b5723c8abe77f68a590af67af8b8cb0db783f46e3dafb6ca",
+      "next_segment_id": "fef4d3a8d1b46174aadcfe95b98726a9a49afd276daa2640d835e46d7917cd82",
+      "notes": [
+        "Hyperlink boundary tokenized for later reinsertion."
+      ],
+      "part_name": "word/document.xml",
+      "plain_source_text": "External link",
+      "previous_block_id": "f8048bafe00a268becfc17a304cd107aa9385eb007b580d119291724473566e8",
+      "previous_segment_id": "b6238c3e387a87daeb9fbc7f470e155dda59c0d86d741843ba3bc621b840f4b1",
+      "protected_text": "{{HYPERLINK_START_0001}}External link{{HYPERLINK_END_0002}}",
+      "requires_review": false,
+      "segment_id": "a3a5d99a5d5716e3766bb360a95e15856f48f2b77919501ac022c5b15c623637",
+      "sequence_index": 5,
+      "source_item_ids": [
+        "57c79023bce8c00de1ce3f69f39beaad1475ddbe48d6f752218d55bd827ced87"
+      ],
+      "source_text": "External link",
+      "source_text_with_tokens": "{{HYPERLINK_START_0001}}External link{{HYPERLINK_END_0002}}",
+      "source_unit_ids": [
+        "57c79023bce8c00de1ce3f69f39beaad1475ddbe48d6f752218d55bd827ced87"
+      ],
+      "token_ids": [
+        "b9b871c3e67ee242b42a9c17cb968d41afce661094bf93caebd362434038d516",
+        "aeffb40fba1d0ecf98814c54f4271f919bfdd31cb95de24988a4f415848eebd8"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[4]/w:hyperlink[1]"
+          ],
+          "block_id": "52279e5f5ed5672148af4a636e5963164547759ce4ce1d51a0d10ed9217c4c89",
+          "kind": "hyperlink_start",
+          "metadata": {
+            "anchor": null,
+            "placement": "start",
+            "relationship_id": "rIdHyper1"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{HYPERLINK_START_0001}}",
+          "preserve_reason": "hyperlink_start_boundary",
+          "source_item_ids": [
+            "57c79023bce8c00de1ce3f69f39beaad1475ddbe48d6f752218d55bd827ced87"
+          ],
+          "source_text": "",
+          "span_end": 24,
+          "span_start": 0,
+          "token_id": "b9b871c3e67ee242b42a9c17cb968d41afce661094bf93caebd362434038d516"
+        },
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[4]/w:hyperlink[1]"
+          ],
+          "block_id": "52279e5f5ed5672148af4a636e5963164547759ce4ce1d51a0d10ed9217c4c89",
+          "kind": "hyperlink_end",
+          "metadata": {
+            "anchor": null,
+            "placement": "end",
+            "relationship_id": "rIdHyper1"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{HYPERLINK_END_0002}}",
+          "preserve_reason": "hyperlink_end_boundary",
+          "source_item_ids": [
+            "57c79023bce8c00de1ce3f69f39beaad1475ddbe48d6f752218d55bd827ced87"
+          ],
+          "source_text": "",
+          "span_end": 59,
+          "span_start": 37,
+          "token_id": "aeffb40fba1d0ecf98814c54f4271f919bfdd31cb95de24988a4f415848eebd8"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "f6440fe2486ebdf6b5723c8abe77f68a590af67af8b8cb0db783f46e3dafb6ca",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[5]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "423139b273e32027a9758a0e690cc5e814c07c79f375bb81ccfb744d6d1ea2f7": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[5]/w:r[4]/w:t[1]"
+        ],
+        "token_count": 3
+      },
+      "next_block_id": "37b979c94c5f5c523681bb6cc9750949e999e0a43e6838e506c7456d8c3f4d6c",
+      "next_segment_id": "48cff34c210a5533682cd22ee646ecb29b31903edb46a96df8fb1fceed0e33d8",
+      "notes": [
+        "Field boundary tokenized for later reinsertion."
+      ],
+      "part_name": "word/document.xml",
+      "plain_source_text": "Displayed ref text",
+      "previous_block_id": "52279e5f5ed5672148af4a636e5963164547759ce4ce1d51a0d10ed9217c4c89",
+      "previous_segment_id": "a3a5d99a5d5716e3766bb360a95e15856f48f2b77919501ac022c5b15c623637",
+      "protected_text": "{{FIELD_BEGIN_0001}}{{FIELD_SEPARATOR_0002}}Displayed ref text{{FIELD_END_0003}}",
+      "requires_review": false,
+      "segment_id": "fef4d3a8d1b46174aadcfe95b98726a9a49afd276daa2640d835e46d7917cd82",
+      "sequence_index": 6,
+      "source_item_ids": [
+        "423139b273e32027a9758a0e690cc5e814c07c79f375bb81ccfb744d6d1ea2f7"
+      ],
+      "source_text": "Displayed ref text",
+      "source_text_with_tokens": "{{FIELD_BEGIN_0001}}{{FIELD_SEPARATOR_0002}}Displayed ref text{{FIELD_END_0003}}",
+      "source_unit_ids": [
+        "423139b273e32027a9758a0e690cc5e814c07c79f375bb81ccfb744d6d1ea2f7"
+      ],
+      "token_ids": [
+        "ab87fb032353f3b1f6cedbd790f3bf92bb71670082007ce6cd6b1522ac7d55da",
+        "bca23842fcaf673a17282f0d330bae41124db600a7501e2bfa05f4a4ed69d2f5",
+        "e82579cd3e8986d680d8213afa5998482001ff114e633df572b666419baa6bf7"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[5]/w:r[1]/w:fldChar[1]"
+          ],
+          "block_id": "f6440fe2486ebdf6b5723c8abe77f68a590af67af8b8cb0db783f46e3dafb6ca",
+          "kind": "field_begin",
+          "metadata": {
+            "field_char_type": "begin"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{FIELD_BEGIN_0001}}",
+          "preserve_reason": "field_begin_boundary",
+          "source_item_ids": [],
+          "source_text": "",
+          "span_end": 20,
+          "span_start": 0,
+          "token_id": "ab87fb032353f3b1f6cedbd790f3bf92bb71670082007ce6cd6b1522ac7d55da"
+        },
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[5]/w:r[3]/w:fldChar[1]"
+          ],
+          "block_id": "f6440fe2486ebdf6b5723c8abe77f68a590af67af8b8cb0db783f46e3dafb6ca",
+          "kind": "field_separator",
+          "metadata": {
+            "field_char_type": "separate"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{FIELD_SEPARATOR_0002}}",
+          "preserve_reason": "field_separate_boundary",
+          "source_item_ids": [],
+          "source_text": "",
+          "span_end": 44,
+          "span_start": 20,
+          "token_id": "bca23842fcaf673a17282f0d330bae41124db600a7501e2bfa05f4a4ed69d2f5"
+        },
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[5]/w:r[5]/w:fldChar[1]"
+          ],
+          "block_id": "f6440fe2486ebdf6b5723c8abe77f68a590af67af8b8cb0db783f46e3dafb6ca",
+          "kind": "field_end",
+          "metadata": {
+            "field_char_type": "end"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{FIELD_END_0003}}",
+          "preserve_reason": "field_end_boundary",
+          "source_item_ids": [],
+          "source_text": "",
+          "span_end": 80,
+          "span_start": 62,
+          "token_id": "e82579cd3e8986d680d8213afa5998482001ff114e633df572b666419baa6bf7"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "37b979c94c5f5c523681bb6cc9750949e999e0a43e6838e506c7456d8c3f4d6c",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[6]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "2543d0b3c9e84545423773ea975f894532f1bd3711c1478a88f150a2f4e05bc0": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[6]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 2
+      },
+      "next_block_id": "6f62f3391879758da653361b473af8b33fbc7b05f4b272735c0f0a683c5fe635",
+      "next_segment_id": "70a7582643d6eb26d63d25d3af68f1c5fcc11ecd760ea6ab56f29e71791b7b8b",
+      "notes": [
+        "Bookmark boundary tokenized for later reinsertion."
+      ],
+      "part_name": "word/document.xml",
+      "plain_source_text": "Bookmarked text",
+      "previous_block_id": "f6440fe2486ebdf6b5723c8abe77f68a590af67af8b8cb0db783f46e3dafb6ca",
+      "previous_segment_id": "fef4d3a8d1b46174aadcfe95b98726a9a49afd276daa2640d835e46d7917cd82",
+      "protected_text": "{{BOOKMARK_START_0001}}Bookmarked text{{BOOKMARK_END_0002}}",
+      "requires_review": false,
+      "segment_id": "48cff34c210a5533682cd22ee646ecb29b31903edb46a96df8fb1fceed0e33d8",
+      "sequence_index": 7,
+      "source_item_ids": [
+        "2543d0b3c9e84545423773ea975f894532f1bd3711c1478a88f150a2f4e05bc0"
+      ],
+      "source_text": "Bookmarked text",
+      "source_text_with_tokens": "{{BOOKMARK_START_0001}}Bookmarked text{{BOOKMARK_END_0002}}",
+      "source_unit_ids": [
+        "2543d0b3c9e84545423773ea975f894532f1bd3711c1478a88f150a2f4e05bc0"
+      ],
+      "token_ids": [
+        "001c1cdc3b9a74c4c78f74a224e3d40f74a1e02f41fb56170457a5af394dac23",
+        "1a2f60c20210279ae86105ae97c577dd709e31cc8135af78bf4336ebc0ab9155"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[6]/w:bookmarkStart[1]"
+          ],
+          "block_id": "37b979c94c5f5c523681bb6cc9750949e999e0a43e6838e506c7456d8c3f4d6c",
+          "kind": "bookmark_start",
+          "metadata": {
+            "bookmark_id": "5",
+            "bookmark_name": "visible-bookmark",
+            "placement": "start"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{BOOKMARK_START_0001}}",
+          "preserve_reason": "bookmark_start_boundary",
+          "source_item_ids": [],
+          "source_text": "",
+          "span_end": 23,
+          "span_start": 0,
+          "token_id": "001c1cdc3b9a74c4c78f74a224e3d40f74a1e02f41fb56170457a5af394dac23"
+        },
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[6]/w:bookmarkEnd[1]"
+          ],
+          "block_id": "37b979c94c5f5c523681bb6cc9750949e999e0a43e6838e506c7456d8c3f4d6c",
+          "kind": "bookmark_end",
+          "metadata": {
+            "bookmark_id": "5",
+            "placement": "end"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{BOOKMARK_END_0002}}",
+          "preserve_reason": "bookmark_end_boundary",
+          "source_item_ids": [],
+          "source_text": "",
+          "span_end": 59,
+          "span_start": 38,
+          "token_id": "1a2f60c20210279ae86105ae97c577dd709e31cc8135af78bf4336ebc0ab9155"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "6f62f3391879758da653361b473af8b33fbc7b05f4b272735c0f0a683c5fe635",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[7]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "5a36b2e73bf81a42b5aa7e50ad0202e9803fb550673e8366ddebccab957cc3de": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[7]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 0
+      },
+      "next_block_id": "e514bb19abe16782a29df072fc0d0c98272685369a9e081fbfcd6ba987408bf0",
+      "next_segment_id": "a5719ab96b02972bf2824b6e1145cdef0460ff96df726ed10ddb2d66804ca440",
+      "notes": [],
+      "part_name": "word/document.xml",
+      "plain_source_text": "Visible after deletion",
+      "previous_block_id": "37b979c94c5f5c523681bb6cc9750949e999e0a43e6838e506c7456d8c3f4d6c",
+      "previous_segment_id": "48cff34c210a5533682cd22ee646ecb29b31903edb46a96df8fb1fceed0e33d8",
+      "protected_text": "Visible after deletion",
+      "requires_review": false,
+      "segment_id": "70a7582643d6eb26d63d25d3af68f1c5fcc11ecd760ea6ab56f29e71791b7b8b",
+      "sequence_index": 8,
+      "source_item_ids": [
+        "5a36b2e73bf81a42b5aa7e50ad0202e9803fb550673e8366ddebccab957cc3de"
+      ],
+      "source_text": "Visible after deletion",
+      "source_text_with_tokens": "Visible after deletion",
+      "source_unit_ids": [
+        "5a36b2e73bf81a42b5aa7e50ad0202e9803fb550673e8366ddebccab957cc3de"
+      ],
+      "token_ids": [],
+      "tokens": [],
+      "warnings": []
+    },
+    {
+      "block_id": "e514bb19abe16782a29df072fc0d0c98272685369a9e081fbfcd6ba987408bf0",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[8]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "43912d759c9e04a57e8577297bc3e66953bdc59755c36d8c20f101a33b53302f": "translatable",
+          "95904fe5d1a6ac98436bd7c8cee87b2225f7c3ad4e16b1c01346f7a65b0c8a4b": "translatable",
+          "bc878284ab2ba1353f37c570c42c89bfb0986c6c48eec4b562e13d79894954ed": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[8]/w:r[1]/w:t[1]",
+          "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:t[1]",
+          "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:t[2]"
+        ],
+        "token_count": 2
+      },
+      "next_block_id": "de3af9f1bbf53c5d04192845135cdab12ad17374f956ab820b74147ec3fc71e1",
+      "next_segment_id": "eb3179f4e4039064b38ab946fe4b03d8de4ed96b8e9c192e6259d1b47143b78e",
+      "notes": [],
+      "part_name": "word/document.xml",
+      "plain_source_text": "Line one\nLine two\tTabbed",
+      "previous_block_id": "6f62f3391879758da653361b473af8b33fbc7b05f4b272735c0f0a683c5fe635",
+      "previous_segment_id": "70a7582643d6eb26d63d25d3af68f1c5fcc11ecd760ea6ab56f29e71791b7b8b",
+      "protected_text": "Line one{{BR_0001}}Line two{{TAB_0002}}Tabbed",
+      "requires_review": false,
+      "segment_id": "a5719ab96b02972bf2824b6e1145cdef0460ff96df726ed10ddb2d66804ca440",
+      "sequence_index": 9,
+      "source_item_ids": [
+        "95904fe5d1a6ac98436bd7c8cee87b2225f7c3ad4e16b1c01346f7a65b0c8a4b",
+        "43912d759c9e04a57e8577297bc3e66953bdc59755c36d8c20f101a33b53302f",
+        "bc878284ab2ba1353f37c570c42c89bfb0986c6c48eec4b562e13d79894954ed"
+      ],
+      "source_text": "Line one\nLine two\tTabbed",
+      "source_text_with_tokens": "Line one{{BR_0001}}Line two{{TAB_0002}}Tabbed",
+      "source_unit_ids": [
+        "95904fe5d1a6ac98436bd7c8cee87b2225f7c3ad4e16b1c01346f7a65b0c8a4b",
+        "43912d759c9e04a57e8577297bc3e66953bdc59755c36d8c20f101a33b53302f",
+        "bc878284ab2ba1353f37c570c42c89bfb0986c6c48eec4b562e13d79894954ed"
+      ],
+      "token_ids": [
+        "b3c19f39b45b2045e9e6285c1153dfe392528c5ad429c1145f18833ed46714d8",
+        "d18c3d1aa1b00ea6848d9aeb3ed7ba9c319bdb652d3e05a05f3ce75aac53e5f0"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:br[1]"
+          ],
+          "block_id": "e514bb19abe16782a29df072fc0d0c98272685369a9e081fbfcd6ba987408bf0",
+          "kind": "line_break",
+          "metadata": {
+            "xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:br[1]"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{BR_0001}}",
+          "preserve_reason": "line_break",
+          "source_item_ids": [],
+          "source_text": "\n",
+          "span_end": 19,
+          "span_start": 8,
+          "token_id": "b3c19f39b45b2045e9e6285c1153dfe392528c5ad429c1145f18833ed46714d8"
+        },
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:tab[1]"
+          ],
+          "block_id": "e514bb19abe16782a29df072fc0d0c98272685369a9e081fbfcd6ba987408bf0",
+          "kind": "tab",
+          "metadata": {
+            "xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:tab[1]"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{TAB_0002}}",
+          "preserve_reason": "tab_character",
+          "source_item_ids": [],
+          "source_text": "\t",
+          "span_end": 39,
+          "span_start": 27,
+          "token_id": "d18c3d1aa1b00ea6848d9aeb3ed7ba9c319bdb652d3e05a05f3ce75aac53e5f0"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "de3af9f1bbf53c5d04192845135cdab12ad17374f956ab820b74147ec3fc71e1",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[9]",
+      "is_translatable": false,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "d30dabb354bd4bce0dd126fbc89e9a20a10b2c32cdb311c1129d8bb5b5bcadd3": "protected"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[9]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 1
+      },
+      "next_block_id": "7abac190bcbcd673093ce0818728376292bc86bf9576e9b4673d8cb8eda59efb",
+      "next_segment_id": "8a70ddd5ec6ca15637dca7da4e4a00fbae1e4cc9dce0d8ce01c69c78bc6696a5",
+      "notes": [
+        "Block contains no translatable candidate text after protection."
+      ],
+      "part_name": "word/document.xml",
+      "plain_source_text": "P001",
+      "previous_block_id": "e514bb19abe16782a29df072fc0d0c98272685369a9e081fbfcd6ba987408bf0",
+      "previous_segment_id": "a5719ab96b02972bf2824b6e1145cdef0460ff96df726ed10ddb2d66804ca440",
+      "protected_text": "{{ID_0001}}",
+      "requires_review": false,
+      "segment_id": "eb3179f4e4039064b38ab946fe4b03d8de4ed96b8e9c192e6259d1b47143b78e",
+      "sequence_index": 10,
+      "source_item_ids": [
+        "d30dabb354bd4bce0dd126fbc89e9a20a10b2c32cdb311c1129d8bb5b5bcadd3"
+      ],
+      "source_text": "P001",
+      "source_text_with_tokens": "{{ID_0001}}",
+      "source_unit_ids": [
+        "d30dabb354bd4bce0dd126fbc89e9a20a10b2c32cdb311c1129d8bb5b5bcadd3"
+      ],
+      "token_ids": [
+        "368751c75ab0019f64e06f50d6c2d8bd6364475e88d70dbf3bf28a5af61a8a1d"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[9]/w:r[1]/w:t[1]"
+          ],
+          "block_id": "de3af9f1bbf53c5d04192845135cdab12ad17374f956ab820b74147ec3fc71e1",
+          "kind": "protected_identifier",
+          "metadata": {
+            "classification": "protected",
+            "classification_reason": "screen_identifier"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{ID_0001}}",
+          "preserve_reason": "screen_identifier",
+          "source_item_ids": [
+            "d30dabb354bd4bce0dd126fbc89e9a20a10b2c32cdb311c1129d8bb5b5bcadd3"
+          ],
+          "source_text": "P001",
+          "span_end": 11,
+          "span_start": 0,
+          "token_id": "368751c75ab0019f64e06f50d6c2d8bd6364475e88d70dbf3bf28a5af61a8a1d"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "7abac190bcbcd673093ce0818728376292bc86bf9576e9b4673d8cb8eda59efb",
+      "block_xml_path": "/w:document[1]/w:body[1]/w:p[10]",
+      "is_translatable": false,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "document",
+        "source_item_classifications": {
+          "4236566f4735c7fbc08a337877b5cf2cb23d5955f8bccff7bbb03badfa9fe8d5": "protected"
+        },
+        "source_item_xml_paths": [
+          "/w:document[1]/w:body[1]/w:p[10]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 1
+      },
+      "next_block_id": "35d12e0048c950fad852518f18967b229d81720669dcc6a618ed3a8557639994",
+      "next_segment_id": "f3cb45703aa75a9efebaea21b25c4e6c1f4b89ef94e4a355de6416b51068798c",
+      "notes": [
+        "Block contains no translatable candidate text after protection."
+      ],
+      "part_name": "word/document.xml",
+      "plain_source_text": "1234",
+      "previous_block_id": "de3af9f1bbf53c5d04192845135cdab12ad17374f956ab820b74147ec3fc71e1",
+      "previous_segment_id": "eb3179f4e4039064b38ab946fe4b03d8de4ed96b8e9c192e6259d1b47143b78e",
+      "protected_text": "{{ID_0001}}",
+      "requires_review": false,
+      "segment_id": "8a70ddd5ec6ca15637dca7da4e4a00fbae1e4cc9dce0d8ce01c69c78bc6696a5",
+      "sequence_index": 11,
+      "source_item_ids": [
+        "4236566f4735c7fbc08a337877b5cf2cb23d5955f8bccff7bbb03badfa9fe8d5"
+      ],
+      "source_text": "1234",
+      "source_text_with_tokens": "{{ID_0001}}",
+      "source_unit_ids": [
+        "4236566f4735c7fbc08a337877b5cf2cb23d5955f8bccff7bbb03badfa9fe8d5"
+      ],
+      "token_ids": [
+        "dcffc949394c8aa0efde3b50c45aad57b94f9ee0eb9b9bd0062f6e3324b70f06"
+      ],
+      "tokens": [
+        {
+          "anchor_xml_paths": [
+            "/w:document[1]/w:body[1]/w:p[10]/w:r[1]/w:t[1]"
+          ],
+          "block_id": "7abac190bcbcd673093ce0818728376292bc86bf9576e9b4673d8cb8eda59efb",
+          "kind": "protected_identifier",
+          "metadata": {
+            "classification": "protected",
+            "classification_reason": "pure_numeric_or_control"
+          },
+          "part_name": "word/document.xml",
+          "placeholder": "{{ID_0001}}",
+          "preserve_reason": "pure_numeric_or_control",
+          "source_item_ids": [
+            "4236566f4735c7fbc08a337877b5cf2cb23d5955f8bccff7bbb03badfa9fe8d5"
+          ],
+          "source_text": "1234",
+          "span_end": 11,
+          "span_start": 0,
+          "token_id": "dcffc949394c8aa0efde3b50c45aad57b94f9ee0eb9b9bd0062f6e3324b70f06"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "35d12e0048c950fad852518f18967b229d81720669dcc6a618ed3a8557639994",
+      "block_xml_path": "/w:hdr[1]/w:p[1]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "header",
+        "source_item_classifications": {
+          "31a607261698bac5a4a052bcd743eae63224f97259b2e8777bcc956aac94eaad": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:hdr[1]/w:p[1]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 0
+      },
+      "next_block_id": "3799eea3583851321e5ecb73dd962e9fb86d6a78923a13c68aded4f4c584f1e6",
+      "next_segment_id": "724d92508d3e7a6964e9f2dd091424c5c61f96d510d3b1db4835c3a0de2f583c",
+      "notes": [],
+      "part_name": "word/header1.xml",
+      "plain_source_text": "Header title",
+      "previous_block_id": "7abac190bcbcd673093ce0818728376292bc86bf9576e9b4673d8cb8eda59efb",
+      "previous_segment_id": "8a70ddd5ec6ca15637dca7da4e4a00fbae1e4cc9dce0d8ce01c69c78bc6696a5",
+      "protected_text": "Header title",
+      "requires_review": false,
+      "segment_id": "f3cb45703aa75a9efebaea21b25c4e6c1f4b89ef94e4a355de6416b51068798c",
+      "sequence_index": 12,
+      "source_item_ids": [
+        "31a607261698bac5a4a052bcd743eae63224f97259b2e8777bcc956aac94eaad"
+      ],
+      "source_text": "Header title",
+      "source_text_with_tokens": "Header title",
+      "source_unit_ids": [
+        "31a607261698bac5a4a052bcd743eae63224f97259b2e8777bcc956aac94eaad"
+      ],
+      "token_ids": [],
+      "tokens": [],
+      "warnings": []
+    },
+    {
+      "block_id": "3799eea3583851321e5ecb73dd962e9fb86d6a78923a13c68aded4f4c584f1e6",
+      "block_xml_path": "/w:ftr[1]/w:p[1]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "footer",
+        "source_item_classifications": {
+          "e5084f8865423547e8ec6cfee89dc8aab261d9c5bfcd9d8326f455391da27e7f": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:ftr[1]/w:p[1]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 0
+      },
+      "next_block_id": "a079cb189e8a76b270cac6b2f562792a36d3d724bda6267f54bead2ee745b1f1",
+      "next_segment_id": "281d9dd423a87ba8c18d03f2fbb68527792f2d5cc177f3a5876bd703f5f64727",
+      "notes": [],
+      "part_name": "word/footer1.xml",
+      "plain_source_text": "Footer text",
+      "previous_block_id": "35d12e0048c950fad852518f18967b229d81720669dcc6a618ed3a8557639994",
+      "previous_segment_id": "f3cb45703aa75a9efebaea21b25c4e6c1f4b89ef94e4a355de6416b51068798c",
+      "protected_text": "Footer text",
+      "requires_review": false,
+      "segment_id": "724d92508d3e7a6964e9f2dd091424c5c61f96d510d3b1db4835c3a0de2f583c",
+      "sequence_index": 13,
+      "source_item_ids": [
+        "e5084f8865423547e8ec6cfee89dc8aab261d9c5bfcd9d8326f455391da27e7f"
+      ],
+      "source_text": "Footer text",
+      "source_text_with_tokens": "Footer text",
+      "source_unit_ids": [
+        "e5084f8865423547e8ec6cfee89dc8aab261d9c5bfcd9d8326f455391da27e7f"
+      ],
+      "token_ids": [],
+      "tokens": [],
+      "warnings": []
+    },
+    {
+      "block_id": "a079cb189e8a76b270cac6b2f562792a36d3d724bda6267f54bead2ee745b1f1",
+      "block_xml_path": "/w:footnotes[1]/w:footnote[1]/w:p[1]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "footnote",
+        "source_item_classifications": {
+          "fa777efebd0ccb1509534b4e442cb32919a99e6a0f0e548b870601fa30c0ec8d": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:footnotes[1]/w:footnote[1]/w:p[1]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 0
+      },
+      "next_block_id": "531b7ff03977194181ebd68c3a535c003d7a1d6b53c893af1c5483262312061b",
+      "next_segment_id": "854c85c491a3a1989696619785f8e95655d24612f4548e698bdef67e44cbddd2",
+      "notes": [],
+      "part_name": "word/footnotes.xml",
+      "plain_source_text": "Footnote text",
+      "previous_block_id": "3799eea3583851321e5ecb73dd962e9fb86d6a78923a13c68aded4f4c584f1e6",
+      "previous_segment_id": "724d92508d3e7a6964e9f2dd091424c5c61f96d510d3b1db4835c3a0de2f583c",
+      "protected_text": "Footnote text",
+      "requires_review": false,
+      "segment_id": "281d9dd423a87ba8c18d03f2fbb68527792f2d5cc177f3a5876bd703f5f64727",
+      "sequence_index": 14,
+      "source_item_ids": [
+        "fa777efebd0ccb1509534b4e442cb32919a99e6a0f0e548b870601fa30c0ec8d"
+      ],
+      "source_text": "Footnote text",
+      "source_text_with_tokens": "Footnote text",
+      "source_unit_ids": [
+        "fa777efebd0ccb1509534b4e442cb32919a99e6a0f0e548b870601fa30c0ec8d"
+      ],
+      "token_ids": [],
+      "tokens": [],
+      "warnings": []
+    },
+    {
+      "block_id": "531b7ff03977194181ebd68c3a535c003d7a1d6b53c893af1c5483262312061b",
+      "block_xml_path": "/w:endnotes[1]/w:endnote[1]/w:p[1]",
+      "is_translatable": true,
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "contains_highlighted_text": false,
+        "highlight_colors": [],
+        "part_role": "endnote",
+        "source_item_classifications": {
+          "07bcd70144a2b6cf527cf08ed6e7e8ed74772e670b322b3095ef0eeb71aadb0d": "translatable"
+        },
+        "source_item_xml_paths": [
+          "/w:endnotes[1]/w:endnote[1]/w:p[1]/w:r[1]/w:t[1]"
+        ],
+        "token_count": 0
+      },
+      "next_block_id": null,
+      "next_segment_id": null,
+      "notes": [],
+      "part_name": "word/endnotes.xml",
+      "plain_source_text": "Endnote text",
+      "previous_block_id": "a079cb189e8a76b270cac6b2f562792a36d3d724bda6267f54bead2ee745b1f1",
+      "previous_segment_id": "281d9dd423a87ba8c18d03f2fbb68527792f2d5cc177f3a5876bd703f5f64727",
+      "protected_text": "Endnote text",
+      "requires_review": false,
+      "segment_id": "854c85c491a3a1989696619785f8e95655d24612f4548e698bdef67e44cbddd2",
+      "sequence_index": 15,
+      "source_item_ids": [
+        "07bcd70144a2b6cf527cf08ed6e7e8ed74772e670b322b3095ef0eeb71aadb0d"
+      ],
+      "source_text": "Endnote text",
+      "source_text_with_tokens": "Endnote text",
+      "source_unit_ids": [
+        "07bcd70144a2b6cf527cf08ed6e7e8ed74772e670b322b3095ef0eeb71aadb0d"
+      ],
+      "token_ids": [],
+      "tokens": [],
+      "warnings": []
+    }
+  ],
+  "source_docx": "d:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.tmp-qa-smoke\\source.docx"
+}

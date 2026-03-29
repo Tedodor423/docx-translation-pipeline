@@ -1,0 +1,138 @@
+Metadata-Version: 2.4
+Name: docx-translation-pipeline
+Version: 0.1.0
+Summary: Production-oriented DOCX translation pipeline skeleton for OOXML-preserving technical translation.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic<3,>=2.7
+Requires-Dist: lxml<6,>=5
+Requires-Dist: regex>=2024.4.16
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8; extra == "dev"
+
+# DOCX Translation Pipeline
+
+This repository contains the initial architecture and early implementation for a production-oriented DOCX translation pipeline focused on OOXML fidelity.
+
+## Core Invariant
+
+Only visible translatable text may change.
+
+Everything else must remain structurally intact:
+
+- DOCX package integrity
+- OOXML part layout
+- bookmarks and cross-references
+- field mechanisms
+- styling structure
+- hyperlinks and relationship wiring
+- protected identifiers, project designations, and technical codes
+
+The current implementation intentionally stays narrow. It already implements:
+
+- DOCX package loading from `.docx` as a read-only ZIP package
+- `[Content_Types].xml` parsing
+- relationship parsing from `.rels` parts
+- package entry enumeration with `PackagePart` metadata
+- conservative discovery of core text-bearing OOXML parts
+- candidate visible-text extraction from supported OOXML parts
+- CLI inspection commands for package and part metadata
+
+It still does **not** yet implement:
+
+- segmentation or protection logic
+- translation provider integration
+- reinsertion logic
+- full QA logic
+
+## Project Structure
+
+- `src/docx_translation_pipeline/models/`
+  Durable Pydantic contracts for config, OOXML text anchors, segments, translation requests/results, QA issues, stage artifacts, and run manifests.
+- `src/docx_translation_pipeline/ooxml/`
+  Low-level OOXML constants and XML helpers. This layer now includes the safe `lxml` parser configuration, namespace utilities, and future XPath-addressing helpers.
+- `src/docx_translation_pipeline/package/`
+  DOCX package loading, relationship parsing, part enumeration, and relevant-part discovery services.
+- `src/docx_translation_pipeline/text/`
+  Candidate node extraction plus future segmentation, token protection, and context-building services.
+- `src/docx_translation_pipeline/providers/`
+  Translation provider abstraction plus a stub provider.
+- `src/docx_translation_pipeline/storage/`
+  Deterministic JSON and JSONL artifact IO, content hashing, and run-manifest persistence.
+- `src/docx_translation_pipeline/stages/`
+  Thin stage classes that define pipeline boundaries and typed outputs.
+- `src/docx_translation_pipeline/orchestration/`
+  Stage registry, checkpointing, rerun behavior, and the runner used by the CLI.
+- `src/docx_translation_pipeline/cli.py`
+  Minimal `argparse` entrypoint. The CLI stays thin and delegates real work to the orchestration layer.
+
+## Why Exact Text Anchors Exist Before Reinsertion
+
+Later reinsertion must update only the intended visible text ranges without damaging neighboring runs, fields, hyperlinks, table structure, text boxes, or bookmarks. The `TextAnchor` and `TextUnit` models therefore exist now, even though extraction is not yet implemented, so later stages have a precise contract for how visible text is addressed inside original OOXML parts.
+
+## Planned Stage Graph
+
+The current stage registry defines these business stages in order:
+
+1. `load_package`
+2. `discover_parts`
+3. `extract_content`
+4. `segment_protect`
+5. `build_context`
+6. `translate`
+7. `reinsert`
+8. `validate`
+9. `export`
+
+The orchestration layer is not treated as a business stage. It owns ordering, checkpointing, resume behavior, and run-manifest persistence.
+
+At the moment, `load_package`, `discover_parts`, and `extract_content` are implemented. Later stages remain declared but intentionally unimplemented.
+
+## Artifact Layout
+
+The project is prepared for a hybrid artifact layout:
+
+```text
+work/
+├─ documents/
+│  └─ {doc_id}/
+│     ├─ 01_load_package/
+│     │  └─ manifest.json
+│     ├─ 02_discover_parts/
+│     │  ├─ manifest.json
+│     │  └─ parts.jsonl
+│     ├─ 03_extract_content/
+│     │  ├─ candidate_nodes.jsonl
+│     │  ├─ manifest.json
+│     │  └─ summary.json
+│     └─ ...
+└─ runs/
+   └─ {run_id}/
+      ├─ run_manifest.json
+      ├─ config.snapshot.json
+      └─ logs/pipeline.log
+```
+
+Document-scoped artifacts are intended to be reusable and deterministic. Run-scoped manifests keep the audit trail for resumable execution.
+
+## Development Notes
+
+- Future OOXML extraction logic should plug into `package/` and `ooxml/`, then return typed artifacts through `stages/extract_content.py`.
+- Candidate node extraction is intentionally pre-segmentation. One `w:t` node is not treated as one translation segment.
+- See `docs/extraction-schema.md` for the extraction record schema and the current pre-segmentation limitations.
+- Relevant-part detection is currently conservative by design. It guarantees the main document, headers, footers, footnotes, endnotes, and comments, then leaves room for broader text-bearing part discovery later.
+- Future reinsertion logic should consume `TranslationArtifact` plus exact anchors from `ExtractionArtifact`; it should not invent new anchor formats.
+- New translation providers should implement the provider interface in `providers/base.py` and register through `providers/__init__.py` without changing CLI code.
+- New QA rules should produce `QAIssue` entries and compose into `QAReport` without coupling to packaging or export internals.
+
+## Sample Commands
+
+```bash
+python -m pip install -e .[dev]
+python -m docx_translation_pipeline list-stages
+python -m docx_translation_pipeline validate-config --config config/pipeline.example.toml
+python -m docx_translation_pipeline inspect-docx path/to/manual.docx
+python -m docx_translation_pipeline list-parts path/to/manual.docx --relevant-only --json
+python -m docx_translation_pipeline extract-nodes path/to/manual.docx --out nodes.json
+python -m docx_translation_pipeline run --config config/pipeline.example.toml
+```

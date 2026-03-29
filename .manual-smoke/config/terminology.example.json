@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "source": "Cell text",
+      "target": "Текст в клетка",
+      "note": "Test glossary entry for a table cell."
+    },
+    {
+      "source": "Displayed ref text",
+      "target": "Показан референтен текст",
+      "note": "Test glossary entry for field-result text.",
+      "forbidden_alternatives": ["Показан текст"]
+    },
+    {
+      "source": "Visible after deletion",
+      "target": "Видим след изтриване",
+      "note": "Test glossary entry for visible text after a deleted run."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "patterns": [
+    {
+      "name": "project_designation",
+      "pattern": "\\b(?:HV13\\.1|HV11\\.1|VV12\\.1|VV11\\.1)\\b",
+      "kind": "exact",
+      "preserve_reason": "Project car designations must remain unchanged."
+    },
+    {
+      "name": "device_code",
+      "pattern": "(?<!\\w)-[A-Z]\\d{1,4}\\b",
+      "kind": "regex",
+      "preserve_reason": "Device and item codes must remain unchanged."
+    }
+  ]
+}

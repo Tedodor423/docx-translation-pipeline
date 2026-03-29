@@ -1,0 +1,10 @@
+source,target,preserve,notes,case_sensitive
+AC,AC,true,International abbreviation remains unchanged.,true
+DC,DC,true,International abbreviation remains unchanged.,true
+Wi-Fi,Wi-Fi,true,International abbreviation remains unchanged.,true
+CAN,CAN,true,International abbreviation remains unchanged.,true
+ADD,ADD,true,International abbreviation remains unchanged.,true
+ETCS,ETCS,true,International abbreviation remains unchanged.,true
+GPS,GPS,true,International abbreviation remains unchanged.,true
+HVAC,HVAC,true,International abbreviation remains unchanged.,true
+AB12,АБ12,false,Test document-specific abbreviation mapping.,true

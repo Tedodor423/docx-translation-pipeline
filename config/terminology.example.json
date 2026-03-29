@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "source": "návod na obsluhu",
+      "target": "инструкция за експлоатация",
+      "note": "Prefer the established railway/manual term instead of a literal translation.",
+      "forbidden_alternatives": ["ръководство за обслужване"]
+    },
+    {
+      "source": "trakční měnič",
+      "target": "тягов преобразувател",
+      "note": "Use established traction equipment terminology."
+    },
+    {
+      "source": "sběrač proudu",
+      "target": "токоснемател",
+      "note": "Use standard railway terminology."
+    },
+    {
+      "source": "hlavní vypínač",
+      "target": "главен прекъсвач",
+      "note": "Use standard electrical terminology."
+    }
+  ]
+}

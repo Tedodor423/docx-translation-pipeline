@@ -1,0 +1,2 @@
+[console_scripts]
+docx-pipeline = docx_translation_pipeline.cli:main

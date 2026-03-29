@@ -1,0 +1,11 @@
+term	preserve_reason	notes	case_sensitive
+HV13.1	Project car designations must remain unchanged.	Exact project designation.	true
+HV11.1	Project car designations must remain unchanged.	Exact project designation.	true
+VV12.1	Project car designations must remain unchanged.	Exact project designation.	true
+VV11.1	Project car designations must remain unchanged.	Exact project designation.	true
+-B750	Device and item codes must remain unchanged.	Exact device/item code.	true
+-S105	Device and item codes must remain unchanged.	Exact device/item code.	true
+-A209	Device and item codes must remain unchanged.	Exact device/item code.	true
+-U5	Device and item codes must remain unchanged.	Exact device/item code.	true
+P001	Screen labels must remain unchanged.	Exact screen label.	true
+P002	Screen labels must remain unchanged.	Exact screen label.	true

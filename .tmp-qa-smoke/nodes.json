@@ -1,0 +1,1104 @@
+{
+  "doc_id": "24246c92648c43aa101bd317193a0af9ed1f381ceff925ca7103bb5f20a1b193",
+  "items": [
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 4,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 0,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[1]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "9e39a6c672c1485ea03c600b51df91dfb4b982f97b47ca536fd707c585febc58",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[1]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Main",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Main"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 4,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 0,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[1]/w:r[2]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[1]/w:r[2]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "5a68232d0de9a5eb91750ee0ac682595d8068c3cd3b1aa0836e92ab10c87fa7b",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[1]",
+        "run_index_in_paragraph": 1,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "body",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "body"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 4,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 0,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[1]/w:r[3]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[1]/w:r[3]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "7a5a88154a33b6580823bb2121cf666e696995f2f34daa382b0d93c0365e2b04",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[1]",
+        "run_index_in_paragraph": 2,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "text",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "text"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 6,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[2]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 1,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[2]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[2]/w:r[1]/w:t[1]"
+      },
+      "classification": "protected",
+      "classification_reason": "project_vehicle_label",
+      "is_translatable_candidate": false,
+      "item_id": "d87dd67a6dffa353d7328458eb18c43b2ee0b8decd13d963c11ab2e54f37b1d0",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[2]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "HV13.1",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "HV13.1"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 13,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[2]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 1,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[2]/w:r[2]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[2]/w:r[2]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "e8d333c4e6d8b8496f1e58fb4993be4e29d5b3c7a4e81a1d4063eef8aa151b63",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[2]",
+        "run_index_in_paragraph": 1,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "ETCS zařízení",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "ETCS zařízení"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 4,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[2]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 1,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[2]/w:r[3]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[2]/w:r[3]/w:t[1]"
+      },
+      "classification": "ambiguous",
+      "classification_reason": "standalone_code_like_identifier",
+      "is_translatable_candidate": false,
+      "item_id": "677c4f95a11286353953ec6133bd54cf8bcec19ebbf9738fec0bf02941841aab",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[2]",
+        "run_index_in_paragraph": 2,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "AB12",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "AB12"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 4,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[3]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 2,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[3]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[3]/w:r[1]/w:t[1]"
+      },
+      "classification": "protected",
+      "classification_reason": "known_abbreviation",
+      "is_translatable_candidate": false,
+      "item_id": "a5c23b58ecf7099716f23a82f87f4f1b20c673c031986391e58ca499ca4777d7",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[3]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "ETCS",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "ETCS"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 9,
+        "character_start": 0,
+        "container_kind": "table_cell",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]",
+          "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 3,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]/w:p[1]/w:r[1]",
+        "table_position": [
+          0,
+          0,
+          0
+        ],
+        "xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]/w:p[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "0a80e5624ff339b14ffa378416db01bafba3c9ece9d50416fefac062becfec09",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "tbl",
+          "tr",
+          "tc",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": true,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]/w:p[1]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[1]",
+        "table_row_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]",
+        "table_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]",
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Cell text",
+      "parent_block_type": "table_cell",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Cell text"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 5,
+        "character_start": 0,
+        "container_kind": "table_cell",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]",
+          "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 4,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]/w:r[1]",
+        "table_position": [
+          0,
+          0,
+          1
+        ],
+        "xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "protected",
+      "classification_reason": "device_or_item_code",
+      "is_translatable_candidate": false,
+      "item_id": "8065e013661f9e0622dec3ee67228524f572cbcf113f0dd4310ad791293dd516",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "tbl",
+          "tr",
+          "tc",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": true,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]/w:p[1]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]/w:tc[2]",
+        "table_row_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]/w:tr[1]",
+        "table_xml_path": "/w:document[1]/w:body[1]/w:tbl[1]",
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "-B750",
+      "parent_block_type": "table_cell",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "-B750"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 13,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[4]"
+        ],
+        "field": null,
+        "hyperlink": {
+          "anchor": null,
+          "is_external": true,
+          "relationship_id": "rIdHyper1",
+          "target": "https://example.invalid/"
+        },
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 5,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[4]/w:hyperlink[1]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[4]/w:hyperlink[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "57c79023bce8c00de1ce3f69f39beaad1475ddbe48d6f752218d55bd827ced87",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "hyperlink",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": true,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[4]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "External link",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "External link"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 18,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[5]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 6,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[5]/w:r[4]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[5]/w:r[4]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "423139b273e32027a9758a0e690cc5e814c07c79f375bb81ccfb744d6d1ea2f7",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[5]",
+        "run_index_in_paragraph": 3,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Displayed ref text",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Displayed ref text"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 15,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[6]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 7,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[6]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[6]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "2543d0b3c9e84545423773ea975f894532f1bd3711c1478a88f150a2f4e05bc0",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[6]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Bookmarked text",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Bookmarked text"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 22,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[7]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 8,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[7]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[7]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "5a36b2e73bf81a42b5aa7e50ad0202e9803fb550673e8366ddebccab957cc3de",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[7]",
+        "run_index_in_paragraph": 1,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Visible after deletion",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Visible after deletion"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 8,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[8]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 9,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "95904fe5d1a6ac98436bd7c8cee87b2225f7c3ad4e16b1c01346f7a65b0c8a4b",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[8]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Line one",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Line one"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 8,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[8]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 9,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[2]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "43912d759c9e04a57e8577297bc3e66953bdc59755c36d8c20f101a33b53302f",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[8]",
+        "run_index_in_paragraph": 1,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Line two",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Line two"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 6,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[8]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 9,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[2]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[8]/w:r[2]/w:t[2]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "bc878284ab2ba1353f37c570c42c89bfb0986c6c48eec4b562e13d79894954ed",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[8]",
+        "run_index_in_paragraph": 1,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 1,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Tabbed",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "Tabbed"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 4,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[9]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 10,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[9]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[9]/w:r[1]/w:t[1]"
+      },
+      "classification": "protected",
+      "classification_reason": "screen_identifier",
+      "is_translatable_candidate": false,
+      "item_id": "d30dabb354bd4bce0dd126fbc89e9a20a10b2c32cdb311c1129d8bb5b5bcadd3",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[9]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "P001",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "P001"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 4,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:document[1]/w:body[1]/w:p[10]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "document"
+        },
+        "paragraph_index": 11,
+        "part_name": "word/document.xml",
+        "run_xml_path": "/w:document[1]/w:body[1]/w:p[10]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:document[1]/w:body[1]/w:p[10]/w:r[1]/w:t[1]"
+      },
+      "classification": "protected",
+      "classification_reason": "pure_numeric_or_control",
+      "is_translatable_candidate": false,
+      "item_id": "4236566f4735c7fbc08a337877b5cf2cb23d5955f8bccff7bbb03badfa9fe8d5",
+      "metadata": {
+        "ancestor_tags": [
+          "document",
+          "body",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:document[1]/w:body[1]/w:p[10]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "1234",
+      "parent_block_type": "paragraph",
+      "part_name": "word/document.xml",
+      "part_role": "document",
+      "raw_text": "1234"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 12,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:hdr[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "header"
+        },
+        "paragraph_index": 0,
+        "part_name": "word/header1.xml",
+        "run_xml_path": "/w:hdr[1]/w:p[1]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:hdr[1]/w:p[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "31a607261698bac5a4a052bcd743eae63224f97259b2e8777bcc956aac94eaad",
+      "metadata": {
+        "ancestor_tags": [
+          "hdr",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:hdr[1]/w:p[1]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Header title",
+      "parent_block_type": "paragraph",
+      "part_name": "word/header1.xml",
+      "part_role": "header",
+      "raw_text": "Header title"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 11,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:ftr[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "footer"
+        },
+        "paragraph_index": 0,
+        "part_name": "word/footer1.xml",
+        "run_xml_path": "/w:ftr[1]/w:p[1]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:ftr[1]/w:p[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "e5084f8865423547e8ec6cfee89dc8aab261d9c5bfcd9d8326f455391da27e7f",
+      "metadata": {
+        "ancestor_tags": [
+          "ftr",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:ftr[1]/w:p[1]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Footer text",
+      "parent_block_type": "paragraph",
+      "part_name": "word/footer1.xml",
+      "part_role": "footer",
+      "raw_text": "Footer text"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 13,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:footnotes[1]/w:footnote[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "footnote"
+        },
+        "paragraph_index": 0,
+        "part_name": "word/footnotes.xml",
+        "run_xml_path": "/w:footnotes[1]/w:footnote[1]/w:p[1]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:footnotes[1]/w:footnote[1]/w:p[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "fa777efebd0ccb1509534b4e442cb32919a99e6a0f0e548b870601fa30c0ec8d",
+      "metadata": {
+        "ancestor_tags": [
+          "footnotes",
+          "footnote",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:footnotes[1]/w:footnote[1]/w:p[1]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Footnote text",
+      "parent_block_type": "paragraph",
+      "part_name": "word/footnotes.xml",
+      "part_role": "footnote",
+      "raw_text": "Footnote text"
+    },
+    {
+      "anchor": {
+        "bookmark": null,
+        "character_end": 12,
+        "character_start": 0,
+        "container_kind": "paragraph",
+        "container_path": [
+          "/w:endnotes[1]/w:endnote[1]/w:p[1]"
+        ],
+        "field": null,
+        "hyperlink": null,
+        "metadata": {
+          "part_role": "endnote"
+        },
+        "paragraph_index": 0,
+        "part_name": "word/endnotes.xml",
+        "run_xml_path": "/w:endnotes[1]/w:endnote[1]/w:p[1]/w:r[1]",
+        "table_position": [],
+        "xml_path": "/w:endnotes[1]/w:endnote[1]/w:p[1]/w:r[1]/w:t[1]"
+      },
+      "classification": "translatable",
+      "classification_reason": "default_translatable",
+      "is_translatable_candidate": true,
+      "item_id": "07bcd70144a2b6cf527cf08ed6e7e8ed74772e670b322b3095ef0eeb71aadb0d",
+      "metadata": {
+        "ancestor_tags": [
+          "endnotes",
+          "endnote",
+          "p",
+          "r",
+          "t"
+        ],
+        "highlight_color": null,
+        "in_hyperlink": false,
+        "in_table": false,
+        "paragraph_xml_path": "/w:endnotes[1]/w:endnote[1]/w:p[1]",
+        "run_index_in_paragraph": 0,
+        "table_cell_xml_path": null,
+        "table_row_xml_path": null,
+        "table_xml_path": null,
+        "text_index_in_run": 0,
+        "xml_space_preserve": false
+      },
+      "normalized_text": "Endnote text",
+      "parent_block_type": "paragraph",
+      "part_name": "word/endnotes.xml",
+      "part_role": "endnote",
+      "raw_text": "Endnote text"
+    }
+  ],
+  "source_docx": "d:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.tmp-qa-smoke\\source.docx"
+}

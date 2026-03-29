@@ -1,0 +1,6 @@
+.env
+work
+.pytest*
+pytest*
+.tmp
+output/

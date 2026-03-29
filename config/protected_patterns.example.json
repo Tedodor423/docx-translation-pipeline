@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "patterns": [
+    {
+      "name": "project_designation",
+      "pattern": "\\b(?:HV13\\.1|HV11\\.1|VV12\\.1|VV11\\.1)\\b",
+      "kind": "exact",
+      "preserve_reason": "Project car designations must remain unchanged."
+    },
+    {
+      "name": "device_code",
+      "pattern": "(?<!\\w)-[A-Z]\\d{1,4}\\b",
+      "kind": "regex",
+      "preserve_reason": "Device and item codes must remain unchanged."
+    },
+    {
+      "name": "screen_label",
+      "pattern": "\\bP\\d{3}\\b",
+      "kind": "regex",
+      "preserve_reason": "Screen labels must remain unchanged."
+    },
+    {
+      "name": "international_abbreviation",
+      "pattern": "\\b(?:AC|DC|Wi-Fi|CAN|ADD|ETCS|GPS|HVAC)\\b",
+      "kind": "exact",
+      "preserve_reason": "International abbreviations must remain unchanged."
+    }
+  ]
+}

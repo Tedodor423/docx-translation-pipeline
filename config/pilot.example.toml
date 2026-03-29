@@ -1,0 +1,64 @@
+[project]
+name = "pilot-cs-bg"
+source_language = "cs"
+target_language = "bg"
+
+[paths]
+source_docx = "input/pilot-sample.docx"
+working_dir = "work"
+output_dir = "output"
+
+[artifacts]
+layout = "hybrid"
+reuse_existing = true
+
+[logging]
+level = "INFO"
+json = false
+
+[provider]
+kind = "llm_json"
+dry_run = true
+transport = "openai_compatible"
+model_name = "replace-with-your-model"
+api_base_url = "https://api.openai.com/v1"
+endpoint_path = "/chat/completions"
+api_key_env_var = "OPENAI_API_KEY"
+timeout_seconds = 120.0
+batch_size = 20
+max_retries = 2
+max_review_retries = 2
+[provider.options]
+use_json_mode = true
+use_json_schema = true
+
+[protection]
+patterns_file = "config/protected_patterns.example.json"
+protected_terms_files = ["config/protected_terms.example.tsv"]
+
+[terminology]
+glossary_file = "config/terminology.example.json"
+abbreviation_files = ["config/abbreviations.example.csv"]
+translation_notes_files = []
+
+[reinsert]
+unsafe_disable_review_filters = false
+unsafe_allow_non_translatable_replacement = false
+unsafe_allow_mixed_formatting_replacement = false
+unsafe_ignore_reported_token_mismatch = false
+
+[qa]
+fail_on_error = true
+
+[stages]
+enabled = [
+  "load_package",
+  "discover_parts",
+  "extract_content",
+  "segment_protect",
+  "build_context",
+  "translate",
+  "reinsert",
+  "validate",
+  "export",
+]

@@ -1,0 +1,50 @@
+DOCX Translation QA Summary
+Document ID: 24246c92648c43aa101bd317193a0af9ed1f381ceff925ca7103bb5f20a1b193
+Source DOCX: D:\Nextcloud\documents\25-29_ox\5_projects\lokomotiva_18Ev2\docx-translation-pipeline\.tmp-qa-smoke\source.docx
+Translated DOCX: D:\Nextcloud\documents\25-29_ox\5_projects\lokomotiva_18Ev2\docx-translation-pipeline\.tmp-qa-smoke\translated.docx
+
+Counts
+- Checked segments: 16
+- Translation items: 12
+- Segments needing review: 15
+- Missing translations: 0
+- Skipped reinsertion: 4
+- Reinsertion review: 1
+- Issues: 17
+- Errors: 0
+- Warnings: 17
+- Info: 0
+
+Top Issue Codes
+- translation.identical_to_source: 10
+- reinsertion.segment_skipped: 4
+- reinsertion.segment_review: 1
+- review.segment_flagged_upstream: 1
+- translation.source_text_still_present: 1
+
+Coverage
+- Deterministic checks:
+  - segment parity and mapping completeness
+  - placeholder token sequence integrity
+  - missing/empty translation detection
+  - protected identifier preservation for resolved supported blocks
+  - numeric value comparison
+  - ZIP archive integrity
+  - OOXML XML parse validity for translated package parts
+  - OOXML root-tag stability for translated package parts
+- Heuristic checks:
+  - terminology target presence
+  - forbidden terminology alternative detection
+  - number-plus-unit anomaly detection
+  - suspicious length anomaly detection
+  - likely untranslated text detection
+- Unsupported areas:
+  - Hyperlink clickability and external target functionality are not exercised; only visible text and OOXML structure are checked.
+  - Bookmark navigability and field execution semantics are not validated beyond preserved XML structure and visible text.
+  - Text boxes, shape text, comments, and image-contained text remain outside the current extraction/reinsertion support set and are not validated here.
+  - Highlight color semantics are surfaced upstream but are not semantically validated in this QA stage.
+  - Microsoft Word application open/repair behavior is not validated automatically.
+
+Notes
+- Token, package, and XML integrity checks are deterministic within the current supported OOXML scope.
+- Terminology, length anomaly, and likely-untranslated checks are heuristic and should be reviewed by an operator.

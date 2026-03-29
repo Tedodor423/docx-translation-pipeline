@@ -1,0 +1,147 @@
+{
+  "dry_run": false,
+  "items": [
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [],
+      "provider_metadata": {},
+      "segment_id": "440afd42e643b98a24e486e18d22e5e00101175762a3c7bb06c63136e7db7891",
+      "translation": "Mainbodytext"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [
+        "{{ID_0001}}"
+      ],
+      "provider_metadata": {},
+      "segment_id": "14bcacd90a95d6f7b6569eba4e636fce1fdf5b0ffb156dd72935489930a8c64e",
+      "translation": "{{ID_0001}}ETCS zařízeníAB12"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [],
+      "provider_metadata": {},
+      "segment_id": "8a15ed3a76ed3d77133748032940bb17c854d3ff6ec69a5f3637676340601305",
+      "translation": "Cell text"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [
+        "{{HYPERLINK_START_0001}}",
+        "{{HYPERLINK_END_0002}}"
+      ],
+      "provider_metadata": {},
+      "segment_id": "a3a5d99a5d5716e3766bb360a95e15856f48f2b77919501ac022c5b15c623637",
+      "translation": "{{HYPERLINK_START_0001}}External link{{HYPERLINK_END_0002}}"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [
+        "{{FIELD_BEGIN_0001}}",
+        "{{FIELD_SEPARATOR_0002}}",
+        "{{FIELD_END_0003}}"
+      ],
+      "provider_metadata": {},
+      "segment_id": "fef4d3a8d1b46174aadcfe95b98726a9a49afd276daa2640d835e46d7917cd82",
+      "translation": "{{FIELD_BEGIN_0001}}{{FIELD_SEPARATOR_0002}}Displayed ref text{{FIELD_END_0003}}"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [
+        "{{BOOKMARK_START_0001}}",
+        "{{BOOKMARK_END_0002}}"
+      ],
+      "provider_metadata": {},
+      "segment_id": "48cff34c210a5533682cd22ee646ecb29b31903edb46a96df8fb1fceed0e33d8",
+      "translation": "{{BOOKMARK_START_0001}}Bookmarked text{{BOOKMARK_END_0002}}"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [],
+      "provider_metadata": {},
+      "segment_id": "70a7582643d6eb26d63d25d3af68f1c5fcc11ecd760ea6ab56f29e71791b7b8b",
+      "translation": "Visible after deletion"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [
+        "{{BR_0001}}",
+        "{{TAB_0002}}"
+      ],
+      "provider_metadata": {},
+      "segment_id": "a5719ab96b02972bf2824b6e1145cdef0460ff96df726ed10ddb2d66804ca440",
+      "translation": "Line one{{BR_0001}}Line two{{TAB_0002}}Tabbed"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [],
+      "provider_metadata": {},
+      "segment_id": "f3cb45703aa75a9efebaea21b25c4e6c1f4b89ef94e4a355de6416b51068798c",
+      "translation": "Header title"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [],
+      "provider_metadata": {},
+      "segment_id": "724d92508d3e7a6964e9f2dd091424c5c61f96d510d3b1db4835c3a0de2f583c",
+      "translation": "Footer text"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [],
+      "provider_metadata": {},
+      "segment_id": "281d9dd423a87ba8c18d03f2fbb68527792f2d5cc177f3a5876bd703f5f64727",
+      "translation": "Footnote text"
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [],
+      "needs_review": false,
+      "preserved_tokens": [],
+      "provider_metadata": {},
+      "segment_id": "854c85c491a3a1989696619785f8e95655d24612f4548e698bdef67e44cbddd2",
+      "translation": "Endnote text"
+    }
+  ],
+  "metadata": {
+    "doc_id": "24246c92648c43aa101bd317193a0af9ed1f381ceff925ca7103bb5f20a1b193"
+  },
+  "producer_version": "0.1.0",
+  "provider_kind": "llm_json",
+  "raw_response_path": null,
+  "request_id": "qa-smoke",
+  "schema_version": "1.0.0",
+  "summary": {
+    "batch_count": 1,
+    "dry_run": false,
+    "issue_counts_by_code": {},
+    "needs_review_count": 0,
+    "notes": [],
+    "retry_count": 0,
+    "segment_count": 12,
+    "translated_count": 12,
+    "validation_failure_count": 0
+  }
+}

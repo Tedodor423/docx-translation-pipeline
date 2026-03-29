@@ -1,0 +1,330 @@
+{
+  "dry_run": true,
+  "items": [
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "49e6347c6c1c2ae9564f9d443b2937a7d5c61cd52e69132078b749c56ba1e6e9",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        },
+        {
+          "code": "context.segment_warning",
+          "message": "The source segment was already marked as risky before translation.",
+          "metadata": {
+            "warnings": [
+              "Ambiguous source item 'AB12' retained without protection in block /w:document[1]/w:body[1]/w:p[2].",
+              "Segment contains ambiguous inline text that may require manual review before translation.",
+              "Segment was flagged earlier for manual review."
+            ]
+          },
+          "severity": "warning"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "308a1f32718ba3ccc287701601222161e9a5a6a1cf6d7a984f589571064d198b",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "9928c9c84bf4ae85c26655df2ded5bb888bea3f92fa808d1ba254e111daa4223",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "7cf025140afec204cf0196513c66b5b5d27e7dd67fd698e174ed0fd2deb1af1b",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "aa0b438f0d55d428df71401c7aa0225b1081bc470a78276bfc66e49351a391aa",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "a7acd9ab9acd7cea219681d714928e82e5fd98cc44b16b64a8004773ce709a67",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "2d703a48c857ff91cec708b55159d528e20d7b9c11f7c695f32c1549f949b54c",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "fc3fc3ed10fa106f6935bf0613d94024586cef945a92bb4959548e085780499b",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "e495c10433782db1768347ccf67a8233a3584e72b567a98c7dc33dc6b0a32b76",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "4ae7bdc4c788b7432053526f97863a0f98703c0b6d4ed5f5f061559b89b954a7",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "e3fa3bf54dc11e18f9a392a0ea6916a1cf65e16ebe21f5e5e25f5ca42aa6596e",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "9a6f888179bf58405ccdbb9996f698227af37a51580cc4edb07d9576eb6f9616",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "07fec6b5739c6161cca04a8471dbcd7684b8a624018888ac9bb28193a0754fe9",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "f437e1aa024677b6d393c12c103f765b49d3921d1dc1fcd253fbef185caa0dd3",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "d854d1c21210f9721915a7bfbf44ac9eaea10efbf26ab3244841de5fdd9cbd1e",
+      "translation": ""
+    },
+    {
+      "applied_terminology_entry_ids": [],
+      "issues": [
+        {
+          "code": "provider.dry_run",
+          "message": "Dry-run mode wrote prompts only and did not call a translation backend.",
+          "metadata": {},
+          "severity": "info"
+        }
+      ],
+      "needs_review": true,
+      "preserved_tokens": [],
+      "provider_metadata": {
+        "mode": "dry_run"
+      },
+      "segment_id": "b64d5744a37e07e06eaa4f7eb62773304c19d17f4ce9101f8cda6682585c250e",
+      "translation": ""
+    }
+  ],
+  "metadata": {
+    "model_name": null,
+    "transport": "dry_run"
+  },
+  "producer_version": "0.1.0",
+  "provider_kind": "llm_json",
+  "raw_response_path": null,
+  "request_id": "e9b45088317119d3bb097096937f8891c8ceb8a9260c276dbe77357086dd9b65",
+  "schema_version": "1.0.0",
+  "summary": {
+    "batch_count": 1,
+    "dry_run": true,
+    "issue_counts_by_code": {
+      "context.segment_warning": 1,
+      "provider.dry_run": 16
+    },
+    "needs_review_count": 16,
+    "notes": [
+      "Dry-run mode produced prompts and placeholder review records only."
+    ],
+    "retry_count": 0,
+    "segment_count": 16,
+    "translated_count": 0,
+    "validation_failure_count": 0
+  }
+}

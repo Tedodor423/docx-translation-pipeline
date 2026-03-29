@@ -1,0 +1,6 @@
+pydantic<3,>=2.7
+lxml<6,>=5
+regex>=2024.4.16
+
+[dev]
+pytest<9,>=8

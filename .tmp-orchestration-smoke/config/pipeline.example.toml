@@ -1,0 +1,33 @@
+[project]
+name = "test"
+source_language = "cs"
+target_language = "bg"
+
+[paths]
+source_docx = "input/manual.docx"
+working_dir = "work"
+output_dir = "output"
+
+[artifacts]
+layout = "hybrid"
+reuse_existing = true
+
+[logging]
+level = "INFO"
+json = false
+
+[provider]
+kind = "llm_json"
+dry_run = true
+transport = "unconfigured"
+
+[protection]
+patterns_file = "config/protected_patterns.example.json"
+protected_terms_files = ["config/protected_terms.example.tsv"]
+
+[terminology]
+glossary_file = "config/terminology.example.json"
+abbreviation_files = ["config/abbreviations.example.csv"]
+
+[qa]
+fail_on_error = true

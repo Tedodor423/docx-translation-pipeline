@@ -1,0 +1,3 @@
+term	preserve_reason	notes	case_sensitive
+P001	Screen labels must remain unchanged.	Test screen label.	true
+P002	Screen labels must remain unchanged.	Test screen label.	true

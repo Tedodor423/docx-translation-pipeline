@@ -1,0 +1,661 @@
+{
+  "items": [
+    {
+      "block_id": "b7d1307c850e997dac626e3b266c0e35916cb4d3d43e8232c808710fa40f0932",
+      "chapter_section_hint": null,
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 0
+      },
+      "next_segment_text": "HV13.1ETCS zařízeníAB12",
+      "part_name": "word/document.xml",
+      "plain_source_text": "Mainbodytext",
+      "previous_segment_text": null,
+      "protected_strings": [],
+      "segment_id": "49e6347c6c1c2ae9564f9d443b2937a7d5c61cd52e69132078b749c56ba1e6e9",
+      "source_text_with_tokens": "Mainbodytext",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "a62c98039605d1b4fcc7ead5b9863d2e0e590aa22b43cf280741b66084a0c7ef",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": true,
+        "token_count": 1
+      },
+      "next_segment_text": "ETCS",
+      "part_name": "word/document.xml",
+      "plain_source_text": "HV13.1ETCS zařízeníAB12",
+      "previous_segment_text": "Mainbodytext",
+      "protected_strings": [
+        {
+          "case_sensitive": true,
+          "entry_id": "eebcdddfa9e9f87bc1eec8e8cb92d7da04a32e070ed961c62eeb4216b3343172",
+          "match_end": 6,
+          "match_start": 0,
+          "metadata": {
+            "token_kind": "protected_identifier"
+          },
+          "normalized_text": "HV13.1",
+          "preserve_reason": "project_vehicle_label",
+          "source_file": null,
+          "source_kind": "segment_token",
+          "text": "HV13.1",
+          "token_ids": [
+            "eebcdddfa9e9f87bc1eec8e8cb92d7da04a32e070ed961c62eeb4216b3343172"
+          ]
+        }
+      ],
+      "segment_id": "308a1f32718ba3ccc287701601222161e9a5a6a1cf6d7a984f589571064d198b",
+      "source_text_with_tokens": "{{ID_0001}}ETCS zařízeníAB12",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation.",
+        "Keep all matched protected strings, identifiers, codes, and immutable abbreviations unchanged.",
+        "This segment was flagged for manual review; do not normalize aggressively."
+      ],
+      "warnings": [
+        "Ambiguous source item 'AB12' retained without protection in block /w:document[1]/w:body[1]/w:p[2].",
+        "Segment contains ambiguous inline text that may require manual review before translation.",
+        "Segment was flagged earlier for manual review."
+      ]
+    },
+    {
+      "block_id": "4f4391c34a2e7e29f807348be2c8ca5fa0923ccdc6c82fbf1e41417b39da2bc6",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 1
+      },
+      "next_segment_text": "Cell text",
+      "part_name": "word/document.xml",
+      "plain_source_text": "ETCS",
+      "previous_segment_text": "HV13.1ETCS zařízeníAB12",
+      "protected_strings": [
+        {
+          "case_sensitive": true,
+          "entry_id": "0fe28c8aa9de3e72a5e6e27bb99ae8108f0791b5ebf15482623333a3ddea1f22",
+          "match_end": 4,
+          "match_start": 0,
+          "metadata": {
+            "token_kind": "abbreviation"
+          },
+          "normalized_text": "ETCS",
+          "preserve_reason": "known_abbreviation",
+          "source_file": null,
+          "source_kind": "segment_token",
+          "text": "ETCS",
+          "token_ids": [
+            "0fe28c8aa9de3e72a5e6e27bb99ae8108f0791b5ebf15482623333a3ddea1f22"
+          ]
+        }
+      ],
+      "segment_id": "9928c9c84bf4ae85c26655df2ded5bb888bea3f92fa808d1ba254e111daa4223",
+      "source_text_with_tokens": "{{ABBR_0001}}",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation.",
+        "Keep all matched protected strings, identifiers, codes, and immutable abbreviations unchanged.",
+        "This segment may not require translation beyond preserving placeholders and protected strings."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "3d6f6b48b8f2be77dd183ab5f0a9e300434266c73a50b54243e8cb8514f469de",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "table_cell",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 0
+      },
+      "next_segment_text": "-B750",
+      "part_name": "word/document.xml",
+      "plain_source_text": "Cell text",
+      "previous_segment_text": "ETCS",
+      "protected_strings": [],
+      "segment_id": "7cf025140afec204cf0196513c66b5b5d27e7dd67fd698e174ed0fd2deb1af1b",
+      "source_text_with_tokens": "Cell text",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "a78bffe28fbcc273d4454432ce3f3635e847ab28cf56d4adc69d2f351f4a1666",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "table_cell",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 1
+      },
+      "next_segment_text": "External link",
+      "part_name": "word/document.xml",
+      "plain_source_text": "-B750",
+      "previous_segment_text": "Cell text",
+      "protected_strings": [
+        {
+          "case_sensitive": true,
+          "entry_id": "59a1432f1944c24ef4361b9ed18b96682ce09d526e5e6d0c1d6be3fe39e22329",
+          "match_end": 5,
+          "match_start": 0,
+          "metadata": {
+            "token_kind": "protected_identifier"
+          },
+          "normalized_text": "-B750",
+          "preserve_reason": "device_or_item_code",
+          "source_file": null,
+          "source_kind": "segment_token",
+          "text": "-B750",
+          "token_ids": [
+            "59a1432f1944c24ef4361b9ed18b96682ce09d526e5e6d0c1d6be3fe39e22329"
+          ]
+        }
+      ],
+      "segment_id": "aa0b438f0d55d428df71401c7aa0225b1081bc470a78276bfc66e49351a391aa",
+      "source_text_with_tokens": "{{ID_0001}}",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation.",
+        "Keep all matched protected strings, identifiers, codes, and immutable abbreviations unchanged.",
+        "This segment may not require translation beyond preserving placeholders and protected strings."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "402903916ec4a75d2f50e154a5d71fc0691efd34b918f5faab3370370017388d",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 2
+      },
+      "next_segment_text": "Displayed ref text",
+      "part_name": "word/document.xml",
+      "plain_source_text": "External link",
+      "previous_segment_text": "-B750",
+      "protected_strings": [],
+      "segment_id": "a7acd9ab9acd7cea219681d714928e82e5fd98cc44b16b64a8004773ce709a67",
+      "source_text_with_tokens": "{{HYPERLINK_START_0001}}External link{{HYPERLINK_END_0002}}",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "087b6a801704c796cdd501f290373535231786337799d58bc20dd2cc57c9e239",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 3
+      },
+      "next_segment_text": "Bookmarked text",
+      "part_name": "word/document.xml",
+      "plain_source_text": "Displayed ref text",
+      "previous_segment_text": "External link",
+      "protected_strings": [],
+      "segment_id": "2d703a48c857ff91cec708b55159d528e20d7b9c11f7c695f32c1549f949b54c",
+      "source_text_with_tokens": "{{FIELD_BEGIN_0001}}{{FIELD_SEPARATOR_0002}}Displayed ref text{{FIELD_END_0003}}",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "16127e801ffefcfa0b998a1b6662c19a4bf4c63298fbed60caf9f00e89740889",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 2
+      },
+      "next_segment_text": "Visible after deletion",
+      "part_name": "word/document.xml",
+      "plain_source_text": "Bookmarked text",
+      "previous_segment_text": "Displayed ref text",
+      "protected_strings": [],
+      "segment_id": "fc3fc3ed10fa106f6935bf0613d94024586cef945a92bb4959548e085780499b",
+      "source_text_with_tokens": "{{BOOKMARK_START_0001}}Bookmarked text{{BOOKMARK_END_0002}}",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "c4511b0a6cff043290f883e14c560779f478052f63f356044ffff3fc491ca71d",
+      "chapter_section_hint": "Mainbodytext",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 0
+      },
+      "next_segment_text": "Line one Line two Tabbed",
+      "part_name": "word/document.xml",
+      "plain_source_text": "Visible after deletion",
+      "previous_segment_text": "Bookmarked text",
+      "protected_strings": [],
+      "segment_id": "e495c10433782db1768347ccf67a8233a3584e72b567a98c7dc33dc6b0a32b76",
+      "source_text_with_tokens": "Visible after deletion",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "f91376faabe95981d4acf2f749c22342c1d8c4618814d38d295a0f5b43ed0d2d",
+      "chapter_section_hint": "Visible after deletion",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 2
+      },
+      "next_segment_text": "P001",
+      "part_name": "word/document.xml",
+      "plain_source_text": "Line one\nLine two\tTabbed",
+      "previous_segment_text": "Visible after deletion",
+      "protected_strings": [],
+      "segment_id": "4ae7bdc4c788b7432053526f97863a0f98703c0b6d4ed5f5f061559b89b954a7",
+      "source_text_with_tokens": "Line one{{BR_0001}}Line two{{TAB_0002}}Tabbed",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "4fa412fb908ab726e9927b7c417316e6c09c2ffcfabbf636f9808ebec2ff7ddc",
+      "chapter_section_hint": "Visible after deletion",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 1
+      },
+      "next_segment_text": "1234",
+      "part_name": "word/document.xml",
+      "plain_source_text": "P001",
+      "previous_segment_text": "Line one Line two Tabbed",
+      "protected_strings": [
+        {
+          "case_sensitive": true,
+          "entry_id": "8311cfb97f67e494c5b689fef5840f71f1ad6bb28b92bd46b206ca1fefc2e0b5",
+          "match_end": 4,
+          "match_start": 0,
+          "metadata": {
+            "token_kind": "protected_identifier"
+          },
+          "normalized_text": "P001",
+          "preserve_reason": "screen_identifier",
+          "source_file": null,
+          "source_kind": "segment_token",
+          "text": "P001",
+          "token_ids": [
+            "8311cfb97f67e494c5b689fef5840f71f1ad6bb28b92bd46b206ca1fefc2e0b5"
+          ]
+        }
+      ],
+      "segment_id": "e3fa3bf54dc11e18f9a392a0ea6916a1cf65e16ebe21f5e5e25f5ca42aa6596e",
+      "source_text_with_tokens": "{{ID_0001}}",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation.",
+        "Keep all matched protected strings, identifiers, codes, and immutable abbreviations unchanged.",
+        "This segment may not require translation beyond preserving placeholders and protected strings."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "66b04979ff46583b01643c6239b01bcd8bc6841bc89ed4b292c408b1e9144f23",
+      "chapter_section_hint": "Visible after deletion",
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "document",
+        "requires_review": false,
+        "token_count": 1
+      },
+      "next_segment_text": "Header title",
+      "part_name": "word/document.xml",
+      "plain_source_text": "1234",
+      "previous_segment_text": "P001",
+      "protected_strings": [
+        {
+          "case_sensitive": true,
+          "entry_id": "409f1b5571b42931f16387fcf411df9e0f34ed7dac12fa0a34f84ebd24dc8de5",
+          "match_end": 4,
+          "match_start": 0,
+          "metadata": {
+            "token_kind": "protected_identifier"
+          },
+          "normalized_text": "1234",
+          "preserve_reason": "pure_numeric_or_control",
+          "source_file": null,
+          "source_kind": "segment_token",
+          "text": "1234",
+          "token_ids": [
+            "409f1b5571b42931f16387fcf411df9e0f34ed7dac12fa0a34f84ebd24dc8de5"
+          ]
+        }
+      ],
+      "segment_id": "9a6f888179bf58405ccdbb9996f698227af37a51580cc4edb07d9576eb6f9616",
+      "source_text_with_tokens": "{{ID_0001}}",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation.",
+        "Keep all matched protected strings, identifiers, codes, and immutable abbreviations unchanged.",
+        "This segment may not require translation beyond preserving placeholders and protected strings."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "fa3a99e78b0af6d92c66bb65351d877da45c282e50ecafde7ba65448f00b37cc",
+      "chapter_section_hint": null,
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "header",
+        "requires_review": false,
+        "token_count": 0
+      },
+      "next_segment_text": "Footer text",
+      "part_name": "word/header1.xml",
+      "plain_source_text": "Header title",
+      "previous_segment_text": "1234",
+      "protected_strings": [],
+      "segment_id": "07fec6b5739c6161cca04a8471dbcd7684b8a624018888ac9bb28193a0754fe9",
+      "source_text_with_tokens": "Header title",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "cdd3dcc7dee9314d2a147355baacaa5898f64e57cfe5c0f6354d48f654372a99",
+      "chapter_section_hint": null,
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "footer",
+        "requires_review": false,
+        "token_count": 0
+      },
+      "next_segment_text": "Footnote text",
+      "part_name": "word/footer1.xml",
+      "plain_source_text": "Footer text",
+      "previous_segment_text": "Header title",
+      "protected_strings": [],
+      "segment_id": "f437e1aa024677b6d393c12c103f765b49d3921d1dc1fcd253fbef185caa0dd3",
+      "source_text_with_tokens": "Footer text",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "067c899575f496fa5cf61f29b4a67591c678938bc706acbc7a70d2b8ecd649de",
+      "chapter_section_hint": null,
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "footnote",
+        "requires_review": false,
+        "token_count": 0
+      },
+      "next_segment_text": "Endnote text",
+      "part_name": "word/footnotes.xml",
+      "plain_source_text": "Footnote text",
+      "previous_segment_text": "Footer text",
+      "protected_strings": [],
+      "segment_id": "d854d1c21210f9721915a7bfbf44ac9eaea10efbf26ab3244841de5fdd9cbd1e",
+      "source_text_with_tokens": "Footnote text",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    },
+    {
+      "block_id": "2cce707348a45889f4a213e84499fd53b110656567de428d8629f42c173b8c1b",
+      "chapter_section_hint": null,
+      "matched_terminology": [],
+      "metadata": {
+        "block_parent_kind": "paragraph",
+        "part_role": "endnote",
+        "requires_review": false,
+        "token_count": 0
+      },
+      "next_segment_text": null,
+      "part_name": "word/endnotes.xml",
+      "plain_source_text": "Endnote text",
+      "previous_segment_text": "Footnote text",
+      "protected_strings": [],
+      "segment_id": "b64d5744a37e07e06eaa4f7eb62773304c19d17f4ce9101f8cda6682585c250e",
+      "source_text_with_tokens": "Endnote text",
+      "translation_instructions": [
+        "Translate from cs to bg.",
+        "Preserve all placeholders exactly as written, including inline boundary tokens.",
+        "Prefer established railway terminology over literal translation."
+      ],
+      "warnings": []
+    }
+  ],
+  "metadata": {
+    "segments_path": "D:\\Nextcloud\\documents\\25-29_ox\\5_projects\\lokomotiva_18Ev2\\docx-translation-pipeline\\.manual-cli-translate\\segments.json"
+  },
+  "producer_version": "0.1.0",
+  "resources": {
+    "abbreviations": [
+      {
+        "case_sensitive": true,
+        "entry_id": "53f47a893069ab896ac792b637d05fb48c728e90325a49a5e51e7cb970013977",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "AC",
+        "target_term": "AC"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "4b60e00ed8692fcfaf82bb8c211cf658e13baffc346320a244333d97420ffa67",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "DC",
+        "target_term": "DC"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "5be908b1dbff92da02ce1cd21374fbe673603edae3bbdc188325fda8cb51bd6a",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "Wi-Fi",
+        "target_term": "Wi-Fi"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "ac377523e836cb4a0dcca2a0beac8370dce2491b32a2aa5b8731d2fecdbae997",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "CAN",
+        "target_term": "CAN"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "4f5531d3906a07701161007267fc86d21c80c7c9e297d88d22ebaa535c2b149f",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "ADD",
+        "target_term": "ADD"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "b03eb58c16419d0651ea7900af8c91b484f730acc27f0466bb6b1564d806757e",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "ETCS",
+        "target_term": "ETCS"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "71c654ce26112b471d53fb24958fe8d3dc7bb14545cabe4fdb0b4ff1e2f5c3b7",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "GPS",
+        "target_term": "GPS"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "e649e1257b270a5492b2996285befb0c71a85cafce3b4892b3150b160bc0db69",
+        "metadata": {
+          "resource_type": "builtin_immutable_abbreviation"
+        },
+        "notes": "Immutable international abbreviation.",
+        "preserve_source": true,
+        "source_file": "<built-in>",
+        "source_term": "HVAC",
+        "target_term": "HVAC"
+      }
+    ],
+    "notes": [
+      "Terminology matching uses conservative longest non-overlapping phrase matches.",
+      "Built-in protected defaults cover project designations, device/item codes, screen labels, and immutable international abbreviations."
+    ],
+    "protected_terms": [
+      {
+        "case_sensitive": true,
+        "entry_id": "294b68845c875382f5a0adafc3953de5aecccce88c1b72a38642f24b5402fadb",
+        "match_kind": "regex",
+        "metadata": {
+          "resource_type": "builtin_protected_pattern"
+        },
+        "notes": "Built-in conservative project designation pattern.",
+        "pattern": "(?<![\\p{L}\\p{N}_])(?:HV|VV)\\d+\\.\\d+(?![\\p{L}\\p{N}_])",
+        "preserve_reason": "Project car designations must remain unchanged.",
+        "source_file": "<built-in>",
+        "source_term": "project_designation"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "3445274d9038a623909e25c3d12e9db7d33286c86da66030f6dd574d9fb9001b",
+        "match_kind": "regex",
+        "metadata": {
+          "resource_type": "builtin_protected_pattern"
+        },
+        "notes": "Built-in conservative device/item code pattern.",
+        "pattern": "(?<![\\p{L}\\p{N}_])-[A-Z]\\d{1,4}(?:\\.\\d+)?(?![\\p{L}\\p{N}_])",
+        "preserve_reason": "Device and item codes must remain unchanged.",
+        "source_file": "<built-in>",
+        "source_term": "device_code"
+      },
+      {
+        "case_sensitive": true,
+        "entry_id": "87357263aaa16fa631bd6d6a20f3e47872a8d8de98c7a43019a926dfecc35f27",
+        "match_kind": "regex",
+        "metadata": {
+          "resource_type": "builtin_protected_pattern"
+        },
+        "notes": "Built-in conservative screen label pattern.",
+        "pattern": "(?<![\\p{L}\\p{N}_])P\\d{3,}(?![\\p{L}\\p{N}_])",
+        "preserve_reason": "Screen labels must remain unchanged.",
+        "source_file": "<built-in>",
+        "source_term": "screen_label"
+      }
+    ],
+    "terminology_entries": []
+  },
+  "schema_version": "1.0.0",
+  "source_language": "cs",
+  "summary": {
+    "context_count": 16,
+    "loaded_abbreviation_count": 8,
+    "loaded_protected_term_count": 11,
+    "loaded_terminology_count": 0,
+    "matched_protected_count": 5,
+    "matched_terminology_count": 0,
+    "notes": [
+      "Chapter/section hints use a conservative short-heading heuristic and may be null.",
+      "Terminology matches use longest non-overlapping phrase selection after protected-span filtering.",
+      "Terminology matching uses conservative longest non-overlapping phrase matches.",
+      "Built-in protected defaults cover project designations, device/item codes, screen labels, and immutable international abbreviations."
+    ],
+    "risky_segment_count": 1,
+    "segment_count": 16
+  },
+  "target_language": "bg"
+}
