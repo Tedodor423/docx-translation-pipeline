@@ -346,12 +346,16 @@ class ReviewRetryService:
             for record in updated_records
             if record.outcome_status is not None
         )
-        reason_code_counts = Counter(record.reason_code or record.reason or "unknown" for record in updated_records)
-        recommended_action_counts = Counter(record.recommended_action.value for record in updated_records)
+        unresolved_records = [
+            record
+            for record in updated_records
+            if record.outcome_status not in {SegmentOutcomeStatus.CLEAN_REINSERTED, SegmentOutcomeStatus.RECOVERED_AFTER_RETRY}
+        ]
+        reason_code_counts = Counter(record.reason_code or record.reason or "unknown" for record in unresolved_records)
+        recommended_action_counts = Counter(record.recommended_action.value for record in unresolved_records)
         problematic_segment_ids = [
             record.segment_id
-            for record in updated_records
-            if record.outcome_status != SegmentOutcomeStatus.CLEAN_REINSERTED
+            for record in unresolved_records
         ]
         retriable_segment_ids = [
             record.segment_id
@@ -380,6 +384,8 @@ class ReviewRetryService:
                 "summary": outcome_report.summary.model_copy(
                     update={
                         "problematic_segment_count": len(problematic_segment_ids),
+                        "recovered_after_retry_count": len(recovered_segment_ids),
+                        "unresolved_after_retry_count": len(problematic_segment_ids),
                         "retriable_segment_count": len(retriable_segment_ids),
                         "outcome_counts": dict(sorted(outcome_counts.items())),
                         "reason_code_counts": dict(sorted(reason_code_counts.items())),

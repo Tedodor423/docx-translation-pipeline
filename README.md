@@ -145,7 +145,8 @@ The current support envelope is intentionally conservative:
 | Field-like structures | Partially supported | Visible field results and boundary tokens are handled conservatively; advanced field semantics are not interpreted. |
 | Highlighted text semantics | Partially supported | Highlight is surfaced into warnings and metadata, but not semantically modeled. |
 | Mixed formatting across runs | Partially supported | Safe same-style groups are reinserted; risky mixed-style redistribution is skipped for review. |
-| Text boxes / shape text | Unsupported | Intentionally outside the current extraction/reinsertion support set. |
+| Text boxes (`w:txbxContent`) | Partially supported | Extracted and reinserted conservatively as text-box paragraphs; broader shape-text behavior is still not fully validated. |
+| Shape text beyond `w:txbxContent` | Unsupported | Still outside the current extraction/reinsertion support set. |
 | Comments | Unsupported | Discovered at package level but not translated or reinserted. |
 | Image-contained text | Unsupported | No OCR or image-text handling is implemented. |
 

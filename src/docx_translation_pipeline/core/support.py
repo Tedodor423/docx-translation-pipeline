@@ -57,6 +57,12 @@ SUPPORT_MATRIX: dict[str, SupportRule] = {
         feature="field_like_structures",
         description="Visible field-result text and field boundaries are preserved conservatively, but field execution semantics are not fully validated.",
     ),
+    "partial_textbox": SupportRule(
+        code="partial_textbox",
+        level=SupportLevel.PARTIALLY_SUPPORTED,
+        feature="text_boxes",
+        description="Word text boxes backed by w:txbxContent are extracted and reinserted conservatively, but broader shape-text behavior is still not fully validated.",
+    ),
     "partial_highlight_semantics": SupportRule(
         code="partial_highlight_semantics",
         level=SupportLevel.PARTIALLY_SUPPORTED,
@@ -73,7 +79,7 @@ SUPPORT_MATRIX: dict[str, SupportRule] = {
         code="unsupported_textbox",
         level=SupportLevel.UNSUPPORTED,
         feature="text_boxes",
-        description="Text boxes are outside the current extraction and reinsertion support boundary.",
+        description="Text boxes without standard w:txbxContent paragraph content are outside the current extraction and reinsertion support boundary.",
     ),
     "unsupported_shape_text": SupportRule(
         code="unsupported_shape_text",

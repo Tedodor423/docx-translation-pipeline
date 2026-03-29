@@ -9,6 +9,7 @@ import regex
 from ..core.enums import TokenKind
 from ..models import (
     AbbreviationEntry,
+    AbbreviationHint,
     ContextBuildSummary,
     MatchedTerminologyEntry,
     ProtectedStringMatch,
@@ -64,6 +65,7 @@ class ContextBuilderService:
             plain_text = segment.plain_source_text or segment.source_text
             protected_matches = self._protected_matches(segment, plain_text, resources)
             terminology_matches = self._terminology_matches(plain_text, resources, protected_matches)
+            abbreviation_hints = self._abbreviation_hints(plain_text, resources, protected_matches)
             previous_segment_text = self._compact_context(
                 segments[index - 1].plain_source_text if index > 0 else None,
                 max_chars=context_window_chars,
@@ -93,6 +95,7 @@ class ContextBuilderService:
                 next_segment_text=next_segment_text,
                 chapter_section_hint=chapter_section_hint,
                 matched_terminology=terminology_matches,
+                abbreviation_hints=abbreviation_hints,
                 protected_strings=protected_matches,
                 translation_instructions=translation_instructions,
                 warnings=warnings,
@@ -103,7 +106,9 @@ class ContextBuilderService:
                     "requires_review": segment.requires_review,
                     "contains_highlighted_text": segment.metadata.get("contains_highlighted_text", False),
                     "highlight_colors": segment.metadata.get("highlight_colors", []),
+                    "abbreviation_hint_count": len(abbreviation_hints),
                     "global_translation_note_count": len(resources.translation_notes),
+                    "annotation_glossary_count": len(resources.annotation_glossary),
                 },
             )
             packages.append(package)
@@ -285,6 +290,49 @@ class ContextBuilderService:
             )
         return entries
 
+    def _abbreviation_hints(
+        self,
+        text: str,
+        resources: TerminologyResources,
+        protected_matches: Sequence[ProtectedStringMatch],
+    ) -> list[AbbreviationHint]:
+        occupied_spans = [
+            (match.match_start, match.match_end)
+            for match in protected_matches
+            if match.match_start is not None and match.match_end is not None
+        ]
+        hints: list[AbbreviationHint] = []
+        seen: set[tuple[str, int, int]] = set()
+        for entry in resources.abbreviations:
+            if entry.preserve_source or not entry.target_term:
+                continue
+            pattern = self._exact_pattern(entry.source_term)
+            flags = 0 if entry.case_sensitive else regex.IGNORECASE
+            for match in regex.finditer(pattern, text, flags=flags):
+                start = match.start()
+                end = match.end()
+                if self._overlaps_any(start, end, occupied_spans):
+                    continue
+                key = (entry.entry_id, start, end)
+                if key in seen:
+                    continue
+                seen.add(key)
+                hints.append(
+                    AbbreviationHint(
+                        entry_id=entry.entry_id,
+                        source_term=entry.source_term,
+                        target_term=entry.target_term,
+                        matched_text=match.group(0),
+                        match_start=start,
+                        match_end=end,
+                        notes=entry.notes,
+                        case_sensitive=entry.case_sensitive,
+                        source_file=entry.source_file,
+                        metadata=dict(entry.metadata),
+                    )
+                )
+        return hints
+
     def _effective_protected_terms(self, resources: TerminologyResources) -> list[ProtectedTermEntry]:
         entries = list(resources.protected_terms)
         for abbreviation in resources.abbreviations:
@@ -378,6 +426,25 @@ class ContextBuilderService:
             instructions.append("Use matched terminology targets where context fits and avoid any listed forbidden alternatives.")
         if any(match.metadata.get("entry_type") == "abbreviation_mapping" for match in terminology_matches):
             instructions.append("Replace the matched Czech document-specific abbreviations with the mapped Bulgarian abbreviations.")
+        if any(not abbreviation.preserve_source and abbreviation.target_term for abbreviation in resources.abbreviations):
+            instructions.append(
+                "When document-specific Czech shorthands have supplied Bulgarian equivalents, replace them with the mapped Bulgarian shorthand rather than keeping the Czech form."
+            )
+        if segment.tokens and any(
+            token.kind in {
+                TokenKind.FIELD_BEGIN,
+                TokenKind.FIELD_SEPARATOR,
+                TokenKind.FIELD_END,
+                TokenKind.HYPERLINK_START,
+                TokenKind.HYPERLINK_END,
+                TokenKind.BOOKMARK_START,
+                TokenKind.BOOKMARK_END,
+            }
+            for token in segment.tokens
+        ):
+            instructions.append(
+                "Visible text between FIELD, HYPERLINK, and BOOKMARK boundary placeholders is translatable; preserve only the placeholders themselves exactly."
+            )
         if resources.translation_notes:
             instructions.append("Apply the supplied global project translation conventions in addition to segment-specific terminology.")
         highlight_colors = segment.metadata.get("highlight_colors") or []

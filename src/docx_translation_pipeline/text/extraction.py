@@ -44,7 +44,7 @@ SUPPORTED_EXTRACTION_ROLES = {
     PartRole.ENDNOTE,
 }
 
-SKIPPED_CONTEXT_NAMES = {"txbxContent", "sdt", "sdtContent"}
+SKIPPED_CONTEXT_NAMES = {"sdt", "sdtContent"}
 
 
 @dataclass(frozen=True, slots=True)
@@ -157,20 +157,27 @@ class CandidateNodeExtractor:
 
         run = nearest_ancestor(text_element, WORDPROCESSINGML_NAMESPACE, "r")
         paragraph = nearest_ancestor(text_element, WORDPROCESSINGML_NAMESPACE, "p")
+        text_box = nearest_ancestor(text_element, WORDPROCESSINGML_NAMESPACE, "txbxContent")
         table = nearest_ancestor(text_element, WORDPROCESSINGML_NAMESPACE, "tbl")
         row = nearest_ancestor(text_element, WORDPROCESSINGML_NAMESPACE, "tr")
         table_cell = nearest_ancestor(text_element, WORDPROCESSINGML_NAMESPACE, "tc")
         hyperlink = nearest_ancestor(text_element, WORDPROCESSINGML_NAMESPACE, "hyperlink")
 
         paragraph_path = stable_element_path(paragraph) if paragraph is not None else None
+        text_box_path = stable_element_path(text_box) if text_box is not None else None
         table_path = stable_element_path(table) if table is not None else None
         row_path = stable_element_path(row) if row is not None else None
         table_cell_path = stable_element_path(table_cell) if table_cell is not None else None
         run_path = stable_element_path(run) if run is not None else None
         text_path = stable_element_path(text_element)
 
-        parent_block_type = ContainerKind.TABLE_CELL if table_cell is not None else ContainerKind.PARAGRAPH
-        container_path = [path for path in [table_cell_path, paragraph_path] if path]
+        if text_box is not None:
+            parent_block_type = ContainerKind.TEXT_BOX
+        elif table_cell is not None:
+            parent_block_type = ContainerKind.TABLE_CELL
+        else:
+            parent_block_type = ContainerKind.PARAGRAPH
+        container_path = [path for path in [text_box_path, table_cell_path, paragraph_path] if path]
 
         anchor = TextAnchor(
             part_name=part.part_name,
@@ -194,6 +201,7 @@ class CandidateNodeExtractor:
 
         metadata = CandidateNodeMetadata(
             paragraph_xml_path=paragraph_path,
+            text_box_xml_path=text_box_path,
             table_xml_path=table_path,
             table_row_xml_path=row_path,
             table_cell_xml_path=table_cell_path,
@@ -202,6 +210,7 @@ class CandidateNodeExtractor:
             xml_space_preserve=text_element.get("{http://www.w3.org/XML/1998/namespace}space") == "preserve",
             highlight_color=run_highlight(text_element),
             in_table=table_cell is not None,
+            in_text_box=text_box is not None,
             in_hyperlink=hyperlink is not None,
             ancestor_tags=ancestor_local_names(text_element),
         )
@@ -236,7 +245,7 @@ class CandidateNodeExtractor:
             return "non_visible"
         ancestors = ancestor_local_names(text_element)
         if "txbxContent" in ancestors:
-            return "unsupported_textbox"
+            return None
         if "textbox" in ancestors:
             return "unsupported_textbox"
         if "textBox" in ancestors:
@@ -258,6 +267,8 @@ class CandidateNodeExtractor:
         metadata: CandidateNodeMetadata,
     ) -> list[str]:
         reasons: list[str] = []
+        if metadata.in_text_box:
+            reasons.append("partial_textbox")
         if metadata.in_table:
             reasons.append("fully_supported_table")
         elif part.role in {PartRole.HEADER, PartRole.FOOTER}:

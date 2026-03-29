@@ -9,7 +9,13 @@ from typing import Any, Iterable, Sequence
 import regex
 
 from ..exceptions import PipelineError
-from ..models import AbbreviationEntry, ProtectedTermEntry, TerminologyEntry, TerminologyResources
+from ..models import (
+    AbbreviationEntry,
+    AnnotationGlossaryEntry,
+    ProtectedTermEntry,
+    TerminologyEntry,
+    TerminologyResources,
+)
 from ..storage import stable_identifier
 
 LOGGER = logging.getLogger(__name__)
@@ -189,6 +195,7 @@ class TerminologyResourceLoader:
         terminology_entries = list(self._builtin_terminology_entries())
         protected_terms = list(self._builtin_protected_terms())
         abbreviations = list(self._builtin_abbreviations())
+        annotation_glossary: list[AnnotationGlossaryEntry] = []
         translation_notes: list[str] = []
         notes: list[str] = [
             "Terminology matching uses conservative longest non-overlapping phrase matches.",
@@ -209,6 +216,7 @@ class TerminologyResourceLoader:
             abbreviations.extend(self.load_abbreviation_file(path))
         for path in translation_note_files:
             translation_notes.extend(self.load_translation_notes_file(path))
+            annotation_glossary.extend(self.load_annotation_glossary_file(path))
         abbreviations.extend(
             self.derive_abbreviation_mappings(
                 glossary_files=glossary_files,
@@ -220,6 +228,7 @@ class TerminologyResourceLoader:
             terminology_entries=self._dedupe_terminology(terminology_entries),
             protected_terms=self._dedupe_protected_terms(protected_terms),
             abbreviations=self._dedupe_abbreviations(abbreviations),
+            annotation_glossary=self._dedupe_annotation_glossary(annotation_glossary),
             notes=list(dict.fromkeys(notes)),
             translation_notes=list(dict.fromkeys(translation_notes)),
         )
@@ -346,6 +355,66 @@ class TerminologyResourceLoader:
             f"Project translation conventions from {path.name}:\n"
             + "\n".join(lines)
         ]
+
+    def load_annotation_glossary_file(self, path: Path) -> list[AnnotationGlossaryEntry]:
+        if path.suffix.lower() not in {".txt", ".md"}:
+            return []
+
+        raw_text = _read_text(path)
+        if _ANNOTATION_ABBREVIATIONS_HEADER not in raw_text and _ANNOTATION_TERMINOLOGY_HEADER not in raw_text:
+            return []
+
+        entries: list[AnnotationGlossaryEntry] = []
+        section: str | None = None
+        for index, raw_line in enumerate(raw_text.splitlines(), start=1):
+            line = raw_line.strip()
+            if not line:
+                continue
+            if line == _ANNOTATION_ABBREVIATIONS_HEADER:
+                section = "abbreviations"
+                continue
+            if line == _ANNOTATION_TERMINOLOGY_HEADER:
+                section = "terminology"
+                continue
+
+            if "\t" not in line:
+                continue
+
+            if section == "abbreviations":
+                if line.startswith("Съкращение") or line.startswith("Списък на използваните съкращения") or line.startswith("Table "):
+                    continue
+                abbreviation_text, meaning_text = [part.strip() for part in line.split("\t", 1)]
+                abbreviation_candidates = _extract_abbreviation_candidates(abbreviation_text)
+                if not abbreviation_candidates:
+                    continue
+                entries.append(
+                    AnnotationGlossaryEntry(
+                        entry_id=stable_identifier("annotation-glossary", str(path.resolve()), abbreviation_candidates[0], str(index)),
+                        abbreviation=abbreviation_candidates[0],
+                        meaning=meaning_text,
+                        source_file=str(path.resolve()),
+                        metadata={"section": section, "line_number": index},
+                    )
+                )
+                continue
+
+            if section == "terminology":
+                if line.startswith("Терминология") or line.startswith("Термин\tОписание"):
+                    continue
+                term_text, description_text = [part.strip() for part in line.split("\t", 1)]
+                abbreviation_candidates = _extract_abbreviation_candidates(term_text)
+                if not abbreviation_candidates:
+                    continue
+                entries.append(
+                    AnnotationGlossaryEntry(
+                        entry_id=stable_identifier("annotation-glossary", str(path.resolve()), abbreviation_candidates[0], str(index)),
+                        abbreviation=abbreviation_candidates[0],
+                        meaning=description_text or term_text,
+                        source_file=str(path.resolve()),
+                        metadata={"section": section, "line_number": index, "term_text": term_text},
+                    )
+                )
+        return entries
 
     def _annotation_abbreviation_lookup(self, path: Path) -> dict[str, str]:
         if path.suffix.lower() not in {".txt", ".md"}:
@@ -610,6 +679,12 @@ class TerminologyResourceLoader:
                 entry.case_sensitive,
             )
             unique[key] = entry
+        return list(unique.values())
+
+    def _dedupe_annotation_glossary(self, entries: Sequence[AnnotationGlossaryEntry]) -> list[AnnotationGlossaryEntry]:
+        unique: dict[str, AnnotationGlossaryEntry] = {}
+        for entry in entries:
+            unique[entry.abbreviation.casefold()] = entry
         return list(unique.values())
 
 

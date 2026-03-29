@@ -92,6 +92,7 @@ class TextUnit(PipelineBaseModel):
 
 class CandidateNodeMetadata(PipelineBaseModel):
     paragraph_xml_path: str | None = None
+    text_box_xml_path: str | None = None
     table_xml_path: str | None = None
     table_row_xml_path: str | None = None
     table_cell_xml_path: str | None = None
@@ -100,6 +101,7 @@ class CandidateNodeMetadata(PipelineBaseModel):
     xml_space_preserve: bool = False
     highlight_color: str | None = None
     in_table: bool = False
+    in_text_box: bool = False
     in_hyperlink: bool = False
     ancestor_tags: list[str] = Field(default_factory=list)
 

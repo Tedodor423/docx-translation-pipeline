@@ -307,6 +307,22 @@ class JsonTranslationResponseParser:
                     )
                 )
 
+        if (
+            any(token.startswith("{{FIELD_") for token in expected_tokens)
+            and request_item.plain_source_text
+            and request_item.plain_source_text.strip()
+        ):
+            source_plain_folded = request_item.plain_source_text.casefold()
+            if source_plain_folded in translation_folded:
+                issues.append(
+                    TranslationIssue(
+                        code="field_display_text.source_still_present",
+                        message="Field-result visible text still appears unchanged in the translation and should be checked.",
+                        severity=IssueSeverity.WARNING,
+                        metadata={"source_text": request_item.plain_source_text},
+                    )
+                )
+
         normalized_issue_codes = {_normalized_issue_code(issue.code) for issue in issues}
         review_only_non_blocking = bool(normalized_issue_codes) and all(
             code in _NON_BLOCKING_REVIEW_CODES for code in normalized_issue_codes

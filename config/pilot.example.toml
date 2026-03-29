@@ -24,8 +24,8 @@ model_name = "replace-with-your-model"
 api_base_url = "https://api.openai.com/v1"
 endpoint_path = "/chat/completions"
 api_key_env_var = "OPENAI_API_KEY"
-timeout_seconds = 120.0
-batch_size = 20
+timeout_seconds = 180.0
+batch_size = 5
 max_retries = 2
 max_review_retries = 2
 [provider.options]

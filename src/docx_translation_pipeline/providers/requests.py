@@ -28,6 +28,10 @@ def build_translation_request(
                 context_item.matched_terminology,
                 key=lambda entry: (entry.match_start, entry.match_end, entry.entry_id),
             ),
+            abbreviation_hints=sorted(
+                context_item.abbreviation_hints,
+                key=lambda entry: (entry.match_start, entry.match_end, entry.entry_id),
+            ),
             protected_strings=sorted(
                 context_item.protected_strings,
                 key=lambda entry: (
@@ -74,6 +78,10 @@ def build_translation_request(
             "loaded_protected_term_count": bundle.summary.loaded_protected_term_count,
             "loaded_abbreviation_count": bundle.summary.loaded_abbreviation_count,
             "global_translation_notes": list(bundle.resources.translation_notes),
+            "annotation_glossary": [
+                entry.model_dump(mode="json")
+                for entry in bundle.resources.annotation_glossary
+            ],
             "bundle_metadata": bundle.metadata,
         },
     )

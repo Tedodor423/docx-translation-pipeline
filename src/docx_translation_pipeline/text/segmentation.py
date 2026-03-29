@@ -94,7 +94,7 @@ class SegmentationService:
                 for reason in segment.support_reasons
             ),
             notes=[
-                "Segments are conservative paragraph-level blocks in this phase.",
+                "Segments are conservative block-level paragraph units in this phase, including supported text-box paragraphs.",
                 "Inline structural fidelity is preserved through tokens with exact OOXML anchor paths.",
                 "Sentence-level splitting inside a paragraph is deferred until a later phase.",
                 "Support-boundary classification is explicit: unsupported structures must not be treated as successfully handled.",

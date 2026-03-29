@@ -14,9 +14,10 @@ Do not emit markdown, code fences, explanations, or extra keys.
 Rules:
 - Translate from Czech to Bulgarian.
 - Preserve every placeholder token exactly as provided, with identical spelling and order.
+- Visible text between FIELD, HYPERLINK, and BOOKMARK boundary placeholders is translatable; only the placeholders themselves are protected.
 - Keep protected identifiers, device codes, project labels, screen labels, and do-not-translate strings unchanged.
 - Keep only immutable international abbreviations unchanged.
-- Replace Czech document-specific abbreviations and shorthands with their Bulgarian equivalents whenever the supplied terminology, abbreviation mappings, or global notes provide them.
+- Replace Czech document-specific abbreviations and shorthands with their Bulgarian equivalents whenever the supplied terminology, abbreviation mappings, or glossary notes provide them.
 - Respect the supplied terminology targets and avoid any forbidden alternatives when they apply.
 - Apply any supplied global translation conventions in addition to segment-specific instructions.
 - If a segment is risky or ambiguous, still return valid JSON and mark that segment with `needs_review=true`.
@@ -109,6 +110,19 @@ def _serialize_protected_strings(item: TranslationRequestItem) -> list[dict[str,
     ]
 
 
+def _serialize_abbreviation_hints(item: TranslationRequestItem) -> list[dict[str, object]]:
+    return [
+        {
+            "entry_id": entry.entry_id,
+            "source_term": entry.source_term,
+            "target_term": entry.target_term,
+            "matched_text": entry.matched_text,
+            "notes": entry.notes,
+        }
+        for entry in item.abbreviation_hints
+    ]
+
+
 def _batch_payload(
     request: TranslationRequest,
     batch_id: str,
@@ -121,6 +135,7 @@ def _batch_payload(
         "source_language": request.source_language,
         "target_language": request.target_language,
         "global_translation_notes": list(request.metadata.get("global_translation_notes", [])),
+        "global_annotation_glossary": list(request.metadata.get("annotation_glossary", [])),
         "segments": [
             {
                 "segment_id": item.segment_id,
@@ -132,6 +147,7 @@ def _batch_payload(
                 "chapter_section_hint": item.chapter_section_hint,
                 "required_tokens": list(item.expected_tokens),
                 "matched_terminology": _serialize_terminology(item),
+                "abbreviation_hints": _serialize_abbreviation_hints(item),
                 "protected_strings": _serialize_protected_strings(item),
                 "translation_instructions": list(item.translation_instructions),
                 "warnings": list(item.warnings),

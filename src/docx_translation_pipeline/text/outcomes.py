@@ -121,8 +121,24 @@ def build_segment_outcome_report(
             "metadata": {
                 **reinsertion_report.metadata,
                 "outcome_counts": dict(sorted(outcome_counts.items())),
-                "reason_code_counts": dict(sorted(reason_code_counts.items())),
-                "recommended_action_counts": dict(sorted(recommended_action_counts.items())),
+                "reason_code_counts": dict(
+                    sorted(
+                        Counter(
+                            (record.reason_code or record.reason or "unknown")
+                            for record in enriched_records
+                            if record.outcome_status not in {SegmentOutcomeStatus.CLEAN_REINSERTED, SegmentOutcomeStatus.RECOVERED_AFTER_RETRY}
+                        ).items()
+                    )
+                ),
+                "recommended_action_counts": dict(
+                    sorted(
+                        Counter(
+                            record.recommended_action.value
+                            for record in enriched_records
+                            if record.outcome_status not in {SegmentOutcomeStatus.CLEAN_REINSERTED, SegmentOutcomeStatus.RECOVERED_AFTER_RETRY}
+                        ).items()
+                    )
+                ),
                 "problematic_segment_ids": problematic_segment_ids,
                 "retriable_segment_ids": retriable_segment_ids,
             },
@@ -137,14 +153,33 @@ def build_segment_outcome_report(
         summary=SegmentOutcomeSummary(
             total_segment_count=len(enriched_records),
             problematic_segment_count=len(problematic_segment_ids),
+            initial_problematic_count=len(problematic_segment_ids),
+            recovered_after_retry_count=0,
+            unresolved_after_retry_count=len(problematic_segment_ids),
             retriable_segment_count=len(retriable_segment_ids),
             outcome_counts=dict(sorted(outcome_counts.items())),
-            reason_code_counts=dict(sorted(reason_code_counts.items())),
-            recommended_action_counts=dict(sorted(recommended_action_counts.items())),
+            reason_code_counts=dict(
+                sorted(
+                    Counter(
+                        (record.reason_code or record.reason or "unknown")
+                        for record in enriched_records
+                        if record.outcome_status not in {SegmentOutcomeStatus.CLEAN_REINSERTED, SegmentOutcomeStatus.RECOVERED_AFTER_RETRY}
+                    ).items()
+                )
+            ),
+            recommended_action_counts=dict(
+                sorted(
+                    Counter(
+                        record.recommended_action.value
+                        for record in enriched_records
+                        if record.outcome_status not in {SegmentOutcomeStatus.CLEAN_REINSERTED, SegmentOutcomeStatus.RECOVERED_AFTER_RETRY}
+                    ).items()
+                )
+            ),
             notes=[
                 "clean_reinserted means the segment was written back without later retry handling.",
-                "recovered_after_retry is reserved for a future retry pass and may be absent in the current implementation.",
-                "The CSV review table contains every non-clean segment outcome for operator triage.",
+                "recovered_after_retry means the segment initially failed a clean pass but was later recovered by the bounded retry flow.",
+                "The CSV review table contains every unresolved non-clean segment outcome for operator triage.",
             ],
         ),
         metadata={

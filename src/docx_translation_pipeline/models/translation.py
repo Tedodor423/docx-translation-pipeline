@@ -44,6 +44,27 @@ class AbbreviationEntry(PipelineBaseModel):
     metadata: JsonDict = Field(default_factory=dict)
 
 
+class AnnotationGlossaryEntry(PipelineBaseModel):
+    entry_id: str
+    abbreviation: str
+    meaning: str
+    source_file: str | None = None
+    metadata: JsonDict = Field(default_factory=dict)
+
+
+class AbbreviationHint(PipelineBaseModel):
+    entry_id: str
+    source_term: str
+    target_term: str
+    matched_text: str
+    match_start: int
+    match_end: int
+    notes: str | None = None
+    case_sensitive: bool = True
+    source_file: str | None = None
+    metadata: JsonDict = Field(default_factory=dict)
+
+
 class MatchedTerminologyEntry(PipelineBaseModel):
     entry_id: str
     source_term: str
@@ -76,6 +97,7 @@ class TerminologyResources(PipelineBaseModel):
     terminology_entries: list[TerminologyEntry] = Field(default_factory=list)
     protected_terms: list[ProtectedTermEntry] = Field(default_factory=list)
     abbreviations: list[AbbreviationEntry] = Field(default_factory=list)
+    annotation_glossary: list[AnnotationGlossaryEntry] = Field(default_factory=list)
     notes: list[str] = Field(default_factory=list)
     translation_notes: list[str] = Field(default_factory=list)
 
@@ -90,6 +112,7 @@ class TranslationContextPackage(PipelineBaseModel):
     next_segment_text: str | None = None
     chapter_section_hint: str | None = None
     matched_terminology: list[MatchedTerminologyEntry] = Field(default_factory=list)
+    abbreviation_hints: list[AbbreviationHint] = Field(default_factory=list)
     protected_strings: list[ProtectedStringMatch] = Field(default_factory=list)
     translation_instructions: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
@@ -135,6 +158,7 @@ class TranslationRequestItem(PipelineBaseModel):
     next_segment_text: str | None = None
     chapter_section_hint: str | None = None
     matched_terminology: list[MatchedTerminologyEntry] = Field(default_factory=list)
+    abbreviation_hints: list[AbbreviationHint] = Field(default_factory=list)
     protected_strings: list[ProtectedStringMatch] = Field(default_factory=list)
     translation_instructions: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)

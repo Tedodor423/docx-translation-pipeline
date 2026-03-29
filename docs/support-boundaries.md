@@ -27,6 +27,7 @@ Partially supported:
 - `partial_hyperlink`
 - `partial_bookmark_span`
 - `partial_field_structure`
+- `partial_textbox`
 - `partial_highlight_semantics`
 - `mixed_formatting_risk`
 

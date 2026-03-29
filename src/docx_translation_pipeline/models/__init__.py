@@ -42,6 +42,8 @@ from .reinsertion import (
 )
 from .translation import (
     AbbreviationEntry,
+    AbbreviationHint,
+    AnnotationGlossaryEntry,
     ContextBuildSummary,
     MatchedTerminologyEntry,
     ProtectedStringMatch,
@@ -80,6 +82,8 @@ from .workflow import (
 __all__ = [
     "ArtifactRef",
     "AbbreviationEntry",
+    "AbbreviationHint",
+    "AnnotationGlossaryEntry",
     "ArtifactsConfig",
     "BaseArtifact",
     "BookmarkRef",

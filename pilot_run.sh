@@ -39,8 +39,8 @@ MODEL_NAME="${MODEL_NAME:-}"
 API_BASE_URL="${API_BASE_URL:-https://api.openai.com/v1}"
 ENDPOINT_PATH="${ENDPOINT_PATH:-/chat/completions}"
 API_KEY_ENV_VAR="${API_KEY_ENV_VAR:-OPENAI_API_KEY}"
-TIMEOUT_SECONDS="${TIMEOUT_SECONDS:-120.0}"
-BATCH_SIZE="${BATCH_SIZE:-20}"
+BATCH_SIZE="${BATCH_SIZE:-5}"
+TIMEOUT_SECONDS="${TIMEOUT_SECONDS:-180.0}"
 MAX_RETRIES="${MAX_RETRIES:-2}"
 MAX_REVIEW_RETRIES="${MAX_REVIEW_RETRIES:-2}"
 TEMPERATURE="${TEMPERATURE:-}"
@@ -273,16 +273,18 @@ if not summary_path.exists():
 summary = json.loads(summary_path.read_text(encoding="utf-8"))
 logical = int(summary.get("logical_segment_count", 0) or 0)
 translated = int(summary.get("translated_segment_count", 0) or 0)
-problematic = int(summary.get("problematic_segment_count", 0) or 0)
+initial_problematic = int(summary.get("initial_problematic_count", 0) or 0)
 recovered = int(summary.get("recovered_after_retry_count", 0) or 0)
+unresolved = int(summary.get("unresolved_after_retry_count", 0) or 0)
 partial = int(summary.get("partial_support_segment_count", 0) or 0)
 unsupported = int(summary.get("unsupported_segment_count", 0) or 0)
 reasons = summary.get("segment_reason_code_counts", {}) or {}
 
 print(f"  Logical segments: {logical}")
 print(f"  Translated segments: {translated}")
-print(f"  Not clean / not fully replaced: {problematic}")
+print(f"  Initially problematic: {initial_problematic}")
 print(f"  Recovered after retry: {recovered}")
+print(f"  Still unresolved after retry: {unresolved}")
 print(f"  Partial-support segments: {partial}")
 print(f"  Unsupported segments: {unsupported}")
 
@@ -293,3 +295,44 @@ if reasons:
 else:
     print("  Top reasons: none")
 ' "$WORK_DIR_NATIVE/pilots/$PILOT_ID/pilot_summary.json"
+
+echo
+echo "Flagged segments (translation_empty, reinsertion_plan_failed):"
+"$PYTHON_BIN" -c '
+import csv
+import sys
+from pathlib import Path
+
+review_csv = Path(sys.argv[1])
+interesting = {"translation_empty", "reinsertion_plan_failed"}
+
+if not review_csv.exists():
+    print("  segment_review_table.csv not found.")
+    raise SystemExit(0)
+
+with review_csv.open("r", encoding="utf-8-sig", newline="") as handle:
+    rows = [row for row in csv.DictReader(handle) if (row.get("reason_code") or "") in interesting]
+
+if not rows:
+    print("  none")
+    raise SystemExit(0)
+
+for row in rows:
+    segment_id = (row.get("segment_id") or "").strip()
+    part_name = (row.get("part_name") or "").strip()
+    chapter = (row.get("section_chapter_hint") or "").strip()
+    source_text = (row.get("source_text") or "").strip()
+    translation_text = (row.get("translation_text") or "").strip()
+    status = (row.get("status") or "").strip()
+    reason = (row.get("reason_code") or "").strip()
+
+    print(f"  - segment_id: {segment_id}")
+    print(f"    part_name: {part_name}")
+    if chapter:
+        print(f"    section_hint: {chapter}")
+    print(f"    status: {status}")
+    print(f"    reason: {reason}")
+    print(f"    source_text: {source_text}")
+    print(f"    translation_text: {translation_text}")
+    print()
+' "$WORK_DIR_NATIVE/pilots/$PILOT_ID/artifacts/07_reinsert/segment_review_table.csv"

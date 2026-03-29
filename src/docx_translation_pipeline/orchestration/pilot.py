@@ -439,7 +439,9 @@ def _build_pilot_summary(
     translated_segment_count = 0
     skipped_segment_count = 0
     problematic_segment_count = 0
+    initial_problematic_count = 0
     recovered_after_retry_count = 0
+    unresolved_after_retry_count = 0
     partial_support_segment_count = 0
     unsupported_segment_count = 0
     segment_outcome_counts: dict[str, int] = {}
@@ -456,17 +458,11 @@ def _build_pilot_summary(
         if outcome_report_path.exists():
             outcome_report = SegmentOutcomeReport.model_validate_json(outcome_report_path.read_text(encoding="utf-8"))
             problematic_segment_count = outcome_report.summary.problematic_segment_count
+            initial_problematic_count = outcome_report.summary.initial_problematic_count
             recovered_after_retry_count = outcome_report.summary.outcome_counts.get("recovered_after_retry", 0)
+            unresolved_after_retry_count = outcome_report.summary.unresolved_after_retry_count
             segment_outcome_counts = dict(outcome_report.summary.outcome_counts)
-            segment_reason_code_counts = dict(
-                sorted(
-                    Counter(
-                        (record.reason_code or record.reason or "unknown")
-                        for record in outcome_report.segments
-                        if record.outcome_status is not None and record.outcome_status.value != "clean_reinserted"
-                    ).items()
-                )
-            )
+            segment_reason_code_counts = dict(outcome_report.summary.reason_code_counts)
     if qa_execution is not None:
         partial_support_segment_count = qa_execution.report.summary.support_counts_by_level.get(
             "partially_supported",
@@ -553,7 +549,9 @@ def _build_pilot_summary(
         translated_segment_count=translated_segment_count,
         skipped_segment_count=skipped_segment_count,
         problematic_segment_count=problematic_segment_count,
+        initial_problematic_count=initial_problematic_count,
         recovered_after_retry_count=recovered_after_retry_count,
+        unresolved_after_retry_count=unresolved_after_retry_count,
         partial_support_segment_count=partial_support_segment_count,
         unsupported_segment_count=unsupported_segment_count,
         segment_outcome_counts=segment_outcome_counts,
@@ -578,12 +576,13 @@ def _pilot_review_checklist(summary: PilotSummaryReport) -> str:
         f"- Logical segments: {summary.logical_segment_count}",
         f"- Translated segments: {summary.translated_segment_count}",
         f"- Skipped segments: {summary.skipped_segment_count}",
-        f"- Problematic segments (not clean): {summary.problematic_segment_count}",
+        f"- Initially problematic segments: {summary.initial_problematic_count}",
         f"- Recovered after retry: {summary.recovered_after_retry_count}",
+        f"- Still unresolved after retry: {summary.unresolved_after_retry_count}",
         f"- Partially supported segments: {summary.partial_support_segment_count}",
         f"- Unsupported segments: {summary.unsupported_segment_count}",
         "",
-        "Top Non-Clean Reason Codes",
+        "Top Unresolved Reason Codes",
     ]
     reason_items = sorted(
         summary.segment_reason_code_counts.items(),

@@ -77,14 +77,14 @@ def resolve_tree_path(root: Any, path: str) -> Any | None:
 
 def paragraph_map(root: Any) -> dict[str, int]:
     mapping: dict[str, int] = {}
-    paragraphs = root.xpath(".//w:p[not(ancestor::w:txbxContent)]", namespaces=OOXML_NAMESPACES)
+    paragraphs = root.xpath(".//w:p", namespaces=OOXML_NAMESPACES)
     for index, paragraph in enumerate(paragraphs):
         mapping[stable_element_path(paragraph)] = index
     return mapping
 
 
 def run_index_in_paragraph(paragraph: Any, run: Any) -> int | None:
-    runs = paragraph.xpath(".//w:r[not(ancestor::w:txbxContent)]", namespaces=OOXML_NAMESPACES)
+    runs = paragraph.xpath(".//w:r", namespaces=OOXML_NAMESPACES)
     for index, candidate in enumerate(runs):
         if candidate is run:
             return index

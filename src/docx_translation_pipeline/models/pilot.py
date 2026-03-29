@@ -40,7 +40,9 @@ class PilotSummaryReport(PipelineBaseModel):
     translated_segment_count: int = 0
     skipped_segment_count: int = 0
     problematic_segment_count: int = 0
+    initial_problematic_count: int = 0
     recovered_after_retry_count: int = 0
+    unresolved_after_retry_count: int = 0
     partial_support_segment_count: int = 0
     unsupported_segment_count: int = 0
     segment_outcome_counts: dict[str, int] = Field(default_factory=dict)
